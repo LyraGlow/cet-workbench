@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-11-28",
+  updated: "2026-11-29",
   news: [
-    { id: "n01", date: "2026-11-05", src: "CGTN·Sports", title: "Sheng Lihao, Wang Zifei retain title at ISSF World Championships", link: "https://news.cgtn.com/news/2026-11-05/Sheng-Lihao-Wang-Zifei-retain-title-at-ISSF-World-Championships-1ROJnZ73KlW/p.html" },
-    { id: "n02", date: "2026-10-15", src: "CGTN·Sports", title: "Changchun welcomes flame as 2027 Winter Universiade countdown begins", link: "https://news.cgtn.com/news/2026-10-15/Changchun-welcomes-flame-as-2027-Winter-Universiade-countdown-begins-1RfXQt5x8kw/p.html" },
-    { id: "n03", date: "2026-10-10", src: "CGTN·Sports", title: "Zheng Qinwen reaches China Open semifinals with straight-set win", link: "https://news.cgtn.com/news/2026-10-10/Zheng-Qinwen-reaches-China-Open-semifinals-with-straight-set-win-1R7KP2weY8g/p.html" },
-    { id: "n04", date: "2026-11-27", src: "CGTN·Culture", title: "Buddha Jumps Over the Wall the crown jewel of Fujian cuisine", link: "https://news.cgtn.com/news/2026-11-27/Buddha-Jumps-Over-the-Wall-the-crown-jewel-of-Fujian-cuisine-1SpAMq8LnJS/p.html" },
-    { id: "n05", date: "2026-11-20", src: "CGTN·Culture", title: "APEC leaders' spouses visit cultural exhibition in Shenzhen", link: "https://news.cgtn.com/news/2026-11-20/APEC-leaders-spouses-visit-cultural-exhibition-in-Shenzhen-1SeaH01tZcY/p.html" },
-    { id: "n06", date: "2026-11-12", src: "CGTN·Culture", title: "China Film Showcase brings Chinese cinema to Dublin", link: "https://news.cgtn.com/news/2026-11-12/China-Film-Showcase-brings-Chinese-cinema-to-Dublin-1S0myvcz5Zu/p.html" },
-    { id: "n07", date: "2026-11-26", src: "CGTN·Travel", title: "Following the seasons: The wisdom of Xinjiang's Kazakh herders", link: "https://news.cgtn.com/news/2026-11-26/Following-the-seasons-The-wisdom-of-Xinjiang-s-Kazakh-herders-1SnZanWEJs4/p.html" },
-    { id: "n08", date: "2026-11-09", src: "CGTN·Travel", title: "What was in his hands?", link: "https://news.cgtn.com/news/2026-11-09/What-was-in-his-hands--1RVDZurzPYk/p.html" },
-    { id: "n09", date: "2026-11-04", src: "CGTN·Travel", title: "Climbing the Great Wall in Mandarin", link: "https://news.cgtn.com/news/2026-11-04/Climbing-the-Great-Wall-in-Mandarin-1RNjaAGWRsk/p.html" },
-    { id: "n10", date: "2026-11-21", src: "CGTN·Business", title: "Why are global business leaders impressed by Shenzhen?", link: "https://news.cgtn.com/news/2026-11-21/Why-are-global-business-leaders-impressed-by-Shenzhen--1SfPUg2VZD2/p.html" },
-    { id: "n11", date: "2026-11-23", src: "CGTN·Business", title: "EU Chamber in China: China-EU dialogue needs tangible results", link: "https://news.cgtn.com/news/2026-11-23/EU-Chamber-in-China-China-EU-dialogue-needs-tangible-results-1SjbMaUqW1G/p.html" },
-    { id: "n12", date: "2026-11-15", src: "CGTN·Business", title: "AmCham China president: Why stability matters for US-China business", link: "https://news.cgtn.com/news/2026-11-15/AmCham-China-president-Why-stability-matters-for-US-China-business-1S5axIt6vyE/p.html" },
-    { id: "n13", date: "2026-11-27", src: "CGTN·China", title: "Bangkok hosts seminar on Xi's book on protecting human rights", link: "https://news.cgtn.com/news/2026-11-27/Bangkok-hosts-seminar-on-Xi-s-book-on-protecting-human-rights-1SpY0m6Brl6/p.html" },
-    { id: "n14", date: "2026-11-27", src: "CGTN·China", title: "Netherlands vows to counter US chip bill targeting ASML China sales", link: "https://news.cgtn.com/news/2026-11-27/Netherlands-vows-to-counter-US-chip-bill-targeting-ASML-China-sales-1SpiBiktaPC/p.html" },
-    { id: "n15", date: "2026-11-26", src: "CGTN·China", title: "China urges Japan to destroy abandoned chemical weapons", link: "https://news.cgtn.com/news/2026-11-26/China-urges-Japan-to-destroy-abandoned-chemical-weapons-1SnqFQ4FRmw/p.html" }
+    { id: "n01", date: "2026-11-18", src: "CGTN·Sports", title: "Beyond Sight: Motivational speaker Nyima Wangdu's mountain journey", link: "https://news.cgtn.com/news/2026-11-18/Beyond-Sight-Motivational-speaker-Nyima-Wangdu-s-mountain-journey-1SafXBs7f2w/p.html" },
+    { id: "n02", date: "2026-10-29", src: "CGTN·Sports", title: "Hong Kexin claims gold for China at World Wrestling Championships", link: "https://news.cgtn.com/news/2026-10-29/Hong-Kexin-claims-gold-for-China-at-World-Wrestling-Championships-1RDbGrrMclG/p.html" },
+    { id: "n03", date: "2026-10-08", src: "CGTN·Sports", title: "Zheng Qinwen reaches China Open quarterfinals after three-set thriller", link: "https://news.cgtn.com/news/2026-10-08/Zheng-Qinwen-reaches-China-Open-quarterfinals-after-three-set-thriller-1R4jk9AsSic/p.html" },
+    { id: "n04", date: "2026-11-25", src: "CGTN·Culture", title: "Lhasa's Old Streets and New Vibes, a Mix of Colors", link: "https://news.cgtn.com/news/2026-11-25/Lhasa-s-Old-Streets-and-New-Vibes-a-Mix-of-Colors--1SkJef0xJuM/p.html" },
+    { id: "n05", date: "2026-11-20", src: "CGTN·Culture", title: "New documentary explores Suzhou's Pingjiang Road", link: "https://news.cgtn.com/news/2026-11-20/New-documentary-explores-Suzhou-s-Pingjiang-Road-1SdUcoH6vCg/p.html" },
+    { id: "n06", date: "2026-11-13", src: "CGTN·Culture", title: "From the wild to the human heart: Films for this winter", link: "https://news.cgtn.com/news/2026-11-13/From-the-wild-to-the-human-heart-Films-for-this-winter-1S2qiIAvfjy/p.html" },
+    { id: "n07", date: "2026-11-25", src: "CGTN·Travel", title: "How the Hani people shaped a living landscape through coexistence", link: "https://news.cgtn.com/news/2026-11-25/How-the-Hani-people-shaped-a-living-landscape-through-coexistence-1Smm5EadQRy/p.html" },
+    { id: "n08", date: "2026-11-12", src: "CGTN·Travel", title: "He Brought Mexican Flavors to China", link: "https://news.cgtn.com/news/2026-11-12/He-Brought-Mexican-Flavors-to-China-1S0w5WL8lB6/p.html" },
+    { id: "n09", date: "2026-11-05", src: "CGTN·Travel", title: "Xiatang Shaobing: Baked in an upside-down wok", link: "https://news.cgtn.com/news/2026-11-05/Xiatang-Shaobing-Baked-in-an-upside-down-wok-1RLzPYI93B6/p.html" },
+    { id: "n10", date: "2026-11-19", src: "CGTN·Business", title: "Phase two of China-ROK free trade agreement negotiations concluded", link: "https://news.cgtn.com/news/2026-11-19/Phase-two-of-China-ROK-free-trade-agreement-negotiations-concluded-1SbN7PRe1Hi/p.html" },
+    { id: "n11", date: "2026-11-24", src: "CGTN·Business", title: "Constructive China-EU dialogue is key to addressing global issues", link: "https://news.cgtn.com/news/2026-11-24/Constructive-China-EU-dialogue-is-key-to-addressing-global-issues-1SkALbjCxtm/p.html" },
+    { id: "n12", date: "2026-11-18", src: "CGTN·Business", title: "Citibank: China-Southeast Asia ties have evolved beyond trade", link: "https://news.cgtn.com/news/2026-11-18/Citibank-China-Southeast-Asia-ties-have-evolved-beyond-trade-1SaLLquJopq/p.html" },
+    { id: "n13", date: "2026-11-28", src: "CGTN·China", title: "Nagasaki museum quietly drops Nanjing 'massacre' for 'incident'", link: "https://news.cgtn.com/news/2026-11-28/Nagasaki-museum-quietly-drops-Nanjing-massacre-for-incident--1SrDJ7WdkfS/p.html" },
+    { id: "n14", date: "2026-11-27", src: "CGTN·China", title: "China-Mongolia-Russia intl. passenger train arrives in Ulan Bator", link: "https://news.cgtn.com/news/2026-11-27/China-Mongolia-Russia-intl-passenger-train-arrives-in-Ulan-Bator-1Sp9dgapp4c/p.html" },
+    { id: "n15", date: "2026-11-27", src: "CGTN·China", title: "Chinese spokesperson says Japan disrupts peace in Asia-Pacific", link: "https://news.cgtn.com/news/2026-11-27/Chinese-spokesperson-says-Japan-disrupts-peace-in-Asia-Pacific-1Sp9gszJIZ2/p.html" }
   ],
   readings: [
     {
