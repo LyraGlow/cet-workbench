@@ -1,7 +1,7 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-04",
+  updated: "2026-12-05",
   news: [
     { id: "n01", date: "2026-11-08", src: "CGTN·Sports", title: "China retains women's trampoline team world title in Nanjing", link: "https://news.cgtn.com/news/2026-11-08/China-retains-women-s-trampoline-team-world-title-in-Nanjing-1RTHJuAjm48/p.html" },
     { id: "n02", date: "2026-10-16", src: "CGTN·Sports", title: "Shared love of pickleball draws young Americans and Chinese together", link: "https://news.cgtn.com/news/2026-10-16/Shared-love-of-pickleball-draws-young-Americans-and-Chinese-together-1RhGZh1Hh8Q/p.html" },
@@ -12,12 +12,12 @@ window.CET_CONTENT = {
     { id: "n07", date: "2026-11-22", src: "CGTN·Travel", title: "How do migrant caravans cross into Mexico?", link: "https://newsus.cgtn.com/news/2026-11-22/How-do-migrant-caravans-cross-into-Mexico--1SgvvVyVG7K/p.html" },
     { id: "n08", date: "2026-11-07", src: "CGTN·Travel", title: "Chengdu to launch comedy festival in 2027 to boost cultural tourism", link: "https://news.cgtn.com/news/2026-11-07/Chengdu-to-launch-comedy-festival-in-2027-to-boost-cultural-tourism-1RSqVmWOXPG/p.html" },
     { id: "n09", date: "2026-11-11", src: "CGTN·Travel", title: "Renting a bike? Here’s What to Say in Mandarin", link: "https://news.cgtn.com/news/2026-11-11/Renting-a-bike-Here-s-What-to-Say-in-Mandarin-1RZcehX3EQg/p.html" },
-    { id: "n10", date: "2026-11-20", src: "CGTN·Business", title: "Anthropic's blockbuster IPO tests Wall Street's faith in the AI boom", link: "https://news.cgtn.com/news/2026-11-20/Anthropic-s-blockbuster-IPO-tests-Wall-Street-s-faith-in-the-AI-boom-1SdtFfj8t44/p.html" },
-    { id: "n11", date: "2026-12-01", src: "CGTN·Business", title: "It wasn't a meteor, it was Shenzhou-23 coming home", link: "https://news.cgtn.com/news/2026-12-01/It-wasn-t-a-meteor-it-was-Shenzhou-23-coming-home-1Swq7VglX5C/p.html" },
-    { id: "n12", date: "2026-11-19", src: "CGTN·Business", title: "China, Russia and US: Global economic share, Asia-Pacific roles", link: "https://news.cgtn.com/news/2026-11-19/China-Russia-and-US-Global-economic-share-Asia-Pacific-roles-1Sc8DxcAHm0/p.html" },
-    { id: "n13", date: "2026-12-03", src: "CGTN·China", title: "Next World: Redefining human-machine interaction", link: "https://news.cgtn.com/news/2026-12-03/Next-World-Redefining-human-machine-interaction-1SzwhInHokM/p.html" },
-    { id: "n14", date: "2026-12-01", src: "CGTN·China", title: "HKSAR hosts Interpol gathering to strengthen intl. cooperation", link: "https://news.cgtn.com/news/2026-12-01/HKSAR-hosts-Interpol-gathering-to-strengthen-intl-cooperation-1SuVVMx3pkc/p.html" },
-    { id: "n15", date: "2026-12-01", src: "CGTN·China", title: "Ski, soak, strike: How Arxan is drawing the world to its snow season", link: "https://news.cgtn.com/news/2026-12-01/Ski-soak-strike-How-Arxan-is-drawing-the-world-to-its-snow-season-1SwjiGRkhiM/p.html" }
+    { id: "n10", date: "2026-11-22", src: "CGTN·Business", title: "Shenzhen will be remembered as a historic landmark in APEC history", link: "https://news.cgtn.com/news/2026-11-22/Shenzhen-will-be-remembered-as-a-historic-landmark-in-APEC-history-1Shbu0oT6qk/p.html" },
+    { id: "n11", date: "2026-11-30", src: "CGTN·Business", title: "New 301 tariff will again be in vain", link: "https://news.cgtn.com/news/2026-11-30/New-301-tariff-will-again-be-in-vain-1SuJFU56mEo/p.html" },
+    { id: "n12", date: "2026-11-20", src: "CGTN·Business", title: "COP31 puts global climate promises to the delivery test", link: "https://news.cgtn.com/news/2026-11-20/COP31-puts-global-climate-promises-to-the-delivery-test-1SdZEkGFnSU/p.html" },
+    { id: "n13", date: "2026-12-04", src: "CGTN·China", title: "North China leopard mom and cubs caught on camera", link: "https://news.cgtn.com/news/2026-12-04/North-China-leopard-mom-and-cubs-caught-on-camera-1SB7wAcYi8E/p.html" },
+    { id: "n14", date: "2026-12-05", src: "CGTN·China", title: "The world's fastest high-speed train completes design finalization", link: "https://news.cgtn.com/news/2026-12-05/The-world-s-fastest-high-speed-train-completes-design-finalization-1SCw3msl2Zq/p.html" },
+    { id: "n15", date: "2026-12-02", src: "CGTN·China", title: "Chinese mainland: DPP lacks sincerity on cross-Strait dialogue", link: "https://news.cgtn.com/news/2026-12-02/Chinese-mainland-DPP-lacks-sincerity-on-cross-Strait-dialogue-1SxRp6ne3ks/p.html" }
   ],
   readings: [
     {
