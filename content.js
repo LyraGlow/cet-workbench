@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-06",
+  updated: "2026-12-07",
   news: [
-    { id: "n01", date: "2026-10-12", src: "CGTN·Sports", title: "China Open draws record crowds, Zheng Qinwen makes history in Beijing", link: "https://news.cgtn.com/news/2026-10-12/China-Open-draws-record-crowds-Zheng-Qinwen-makes-history-in-Beijing-1RaUH1tyWju/p.html" },
-    { id: "n02", date: "2026-10-26", src: "CGTN·Sports", title: "Chen Yi crowned in women's singles at table tennis Asian Championships", link: "https://news.cgtn.com/news/2026-10-26/Chen-Yi-crowned-in-women-s-singles-at-table-tennis-Asian-Championships-1RydnRZWy7C/p.html" },
-    { id: "n03", date: "2026-10-23", src: "CGTN·Sports", title: "China women clinch wheelchair basketball title at Asian Para Games", link: "https://news.cgtn.com/news/2026-10-23/China-women-clinch-wheelchair-basketball-title-at-Asian-Para-Games-1RtdfXLKlCo/p.html" },
-    { id: "n04", date: "2026-11-30", src: "CGTN·Culture", title: "Longjing prawns, a taste of Hangzhou", link: "https://news.cgtn.com/news/2026-11-30/Longjing-prawns-a-taste-of-Hangzhou-1SuF0DUvfvq/p.html" },
-    { id: "n05", date: "2026-11-20", src: "CGTN·Culture", title: "Two rare pheasants, one unusual encounter!", link: "https://news.cgtn.com/news/2026-11-20/Two-rare-pheasants-one-unusual-encounter--1ScHPl1Otfa/p.html" },
-    { id: "n06", date: "2026-11-26", src: "CGTN·Culture", title: "Following the seasons: The wisdom of Xinjiang's Kazakh herders", link: "https://news.cgtn.com/news/2026-11-26/Following-the-seasons-The-wisdom-of-Xinjiang-s-Kazakh-herders-1SnZanWEJs4/p.html" },
-    { id: "n07", date: "2026-11-17", src: "CGTN·Travel", title: "Ambassador Xie Feng urges stronger ties at US-China Hong Kong Forum", link: "https://newsus.cgtn.com/news/2026-11-17/Ambassador-Xie-Feng-urges-stronger-ties-at-US-China-Hong-Kong-Forum-1S8qQUbHVw4/p.html" },
-    { id: "n08", date: "2026-11-08", src: "CGTN·Travel", title: "From viral TikTok trend to real-life adventure", link: "https://news.cgtn.com/news/2026-11-08/From-viral-TikTok-trend-to-real-life-adventure-1RSxrV7lY8U/p.html" },
-    { id: "n09", date: "2026-11-06", src: "CGTN·Travel", title: "How Tongling is protecting the Yangtze River", link: "https://news.cgtn.com/news/2026-11-06/How-Tongling-is-protecting-the-Yangtze-River-1RQWW76YOhW/p.html" },
-    { id: "n10", date: "2026-12-01", src: "CGTN·Business", title: "Shared benefits help local communities to work together", link: "https://news.cgtn.com/news/2026-12-01/Shared-benefits-help-local-communities-to-work-together-1Swnyuttti8/p.html" },
-    { id: "n11", date: "2026-12-01", src: "CGTN·Business", title: "Commerce ministry 'firmly opposes' US business advisory on China", link: "https://news.cgtn.com/news/2026-12-01/Chinese-commerce-ministry-firmly-opposes-US-business-advisory-on-China-1SwKUmKhQHK/p.html" },
-    { id: "n12", date: "2026-11-23", src: "CGTN·Business", title: "Canadian journalist: Chinese modernization benefits the world", link: "https://news.cgtn.com/news/2026-11-23/Canadian-journalist-Chinese-modernization-benefits-the-world-1Sj1oS0VnNe/p.html" },
-    { id: "n13", date: "2026-12-06", src: "CGTN·China", title: "What can be done to stop Asian hate in the US?", link: "https://newsus.cgtn.com/news/2026-12-06/What-can-be-done-to-stop-Asian-hate-in-the-US--1SE3112NWog/p.html" },
-    { id: "n14", date: "2026-12-03", src: "CGTN·China", title: "Wang Yi says China-Luxembourg cooperation has been solidly promoted", link: "https://news.cgtn.com/news/2026-12-03/Wang-Yi-says-China-Luxembourg-cooperation-has-been-solidly-promoted-1SzKgbJ4kHS/p.html" },
-    { id: "n15", date: "2026-12-03", src: "CGTN·China", title: "China's Kuaizhou-11 rocket launches space experiment complex", link: "https://news.cgtn.com/news/2026-12-03/China-s-Kuaizhou-11-rocket-launches-space-experiment-complex-1SzO5VU35CM/p.html" }
+    { id: "n01", date: "2026-11-01", src: "CGTN·Sports", title: "Xi's special envoy attends opening ceremony of 4th Youth Olympic Games", link: "https://news.cgtn.com/news/2026-11-01/Xi-s-special-envoy-attends-opening-ceremony-of-4th-Youth-Olympic-Games-1RIxwbKqre0/p.html" },
+    { id: "n02", date: "2026-12-06", src: "CGTN·Sports", title: "Chinese swimmers set four new Asian records at Short Course Worlds", link: "https://news.cgtn.com/news/2026-12-06/Chinese-swimmers-set-four-new-Asian-records-at-Short-Course-Worlds-1SEdbnm4ppK/p.html" },
+    { id: "n03", date: "2026-10-24", src: "CGTN·Sports", title: "Baoji Marathon draws 31,000 runners, highlights ancient culture", link: "https://news.cgtn.com/news/2026-10-24/Baoji-Marathon-draws-31-000-runners-highlights-ancient-culture-1RvD06t6jHG/p.html" },
+    { id: "n04", date: "2026-12-01", src: "CGTN·Culture", title: "Wensi tofu soup: A delicate showcase of Huaiyang cuisine", link: "https://news.cgtn.com/news/2026-12-01/Wensi-tofu-soup-A-delicate-showcase-of-Huaiyang-cuisine-1Swh6k1T7SU/p.html" },
+    { id: "n05", date: "2026-12-06", src: "CGTN·Culture", title: "Global video media forum opens in central China", link: "https://news.cgtn.com/news/2026-12-06/Global-video-media-forum-opens-in-central-China-1SEoSiTW4lW/p.html" },
+    { id: "n06", date: "2026-11-25", src: "CGTN·Culture", title: "Lhasa's Old Streets and New Vibes, a Mix of Colors", link: "https://news.cgtn.com/news/2026-11-25/Lhasa-s-Old-Streets-and-New-Vibes-a-Mix-of-Colors--1SkJef0xJuM/p.html" },
+    { id: "n07", date: "2026-11-19", src: "CGTN·Travel", title: "Goitered gazelles roam the Xinjiang Gobi", link: "https://news.cgtn.com/news/2026-11-19/Goitered-gazelles-roam-the-Xinjiang-Gobi-1SceC9kkPPq/p.html" },
+    { id: "n08", date: "2026-12-06", src: "CGTN·Travel", title: "Living cultural system behind Chinese food in ancient times", link: "https://news.cgtn.com/news/2026-12-06/Living-cultural-system-behind-Chinese-food-in-ancient-times-1SEcMkLUT72/p.html" },
+    { id: "n09", date: "2026-11-11", src: "CGTN·Travel", title: "Renting a bike? Here’s What to Say in Mandarin", link: "https://news.cgtn.com/news/2026-11-11/Renting-a-bike-Here-s-What-to-Say-in-Mandarin-1RZcehX3EQg/p.html" },
+    { id: "n10", date: "2026-12-06", src: "CGTN·Business", title: "Kenya's UFAA holds billions in unclaimed assets", link: "https://newsaf.cgtn.com/news/2026-12-06/Kenya-s-UFAA-holds-billions-in-unclaimed-assets-1SEDvQKtGeY/p.html" },
+    { id: "n11", date: "2026-11-30", src: "CGTN·Business", title: "New 301 tariff will again be in vain", link: "https://news.cgtn.com/news/2026-11-30/New-301-tariff-will-again-be-in-vain-1SuJFU56mEo/p.html" },
+    { id: "n12", date: "2026-11-22", src: "CGTN·Business", title: "China rolls out policy package to stabilize market and expectations", link: "https://news.cgtn.com/news/2026-11-22/China-rolls-out-policy-package-to-stabilize-market-and-expectations-1ShDFzCbgqc/p.html" },
+    { id: "n13", date: "2026-12-06", src: "CGTN·China", title: "Type 055 destroyer named 'Zhuhai' to open at Airshow China", link: "https://news.cgtn.com/news/2026-12-06/Type-055-destroyer-to-open-at-Airshow-China-named-Zhuhai--1SEuNa2YNGg/p.html" },
+    { id: "n14", date: "2026-12-06", src: "CGTN·China", title: "South African researcher urges G20 to address global development gaps", link: "https://news.cgtn.com/news/2026-12-06/South-African-researcher-urges-G20-to-address-global-development-gaps-1SEzlWSLbyM/p.html" },
+    { id: "n15", date: "2026-12-04", src: "CGTN·China", title: "German foreign minister to visit China", link: "https://news.cgtn.com/news/2026-12-04/German-foreign-minister-to-visit-China-1SBhgFi6wms/p.html" }
   ],
   readings: [
     {
