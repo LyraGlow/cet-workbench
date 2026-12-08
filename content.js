@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-07",
+  updated: "2026-12-08",
   news: [
-    { id: "n01", date: "2026-11-01", src: "CGTN·Sports", title: "Xi's special envoy attends opening ceremony of 4th Youth Olympic Games", link: "https://news.cgtn.com/news/2026-11-01/Xi-s-special-envoy-attends-opening-ceremony-of-4th-Youth-Olympic-Games-1RIxwbKqre0/p.html" },
-    { id: "n02", date: "2026-12-06", src: "CGTN·Sports", title: "Chinese swimmers set four new Asian records at Short Course Worlds", link: "https://news.cgtn.com/news/2026-12-06/Chinese-swimmers-set-four-new-Asian-records-at-Short-Course-Worlds-1SEdbnm4ppK/p.html" },
-    { id: "n03", date: "2026-10-24", src: "CGTN·Sports", title: "Baoji Marathon draws 31,000 runners, highlights ancient culture", link: "https://news.cgtn.com/news/2026-10-24/Baoji-Marathon-draws-31-000-runners-highlights-ancient-culture-1RvD06t6jHG/p.html" },
-    { id: "n04", date: "2026-12-01", src: "CGTN·Culture", title: "Wensi tofu soup: A delicate showcase of Huaiyang cuisine", link: "https://news.cgtn.com/news/2026-12-01/Wensi-tofu-soup-A-delicate-showcase-of-Huaiyang-cuisine-1Swh6k1T7SU/p.html" },
-    { id: "n05", date: "2026-12-06", src: "CGTN·Culture", title: "Global video media forum opens in central China", link: "https://news.cgtn.com/news/2026-12-06/Global-video-media-forum-opens-in-central-China-1SEoSiTW4lW/p.html" },
-    { id: "n06", date: "2026-11-25", src: "CGTN·Culture", title: "Lhasa's Old Streets and New Vibes, a Mix of Colors", link: "https://news.cgtn.com/news/2026-11-25/Lhasa-s-Old-Streets-and-New-Vibes-a-Mix-of-Colors--1SkJef0xJuM/p.html" },
-    { id: "n07", date: "2026-11-19", src: "CGTN·Travel", title: "Goitered gazelles roam the Xinjiang Gobi", link: "https://news.cgtn.com/news/2026-11-19/Goitered-gazelles-roam-the-Xinjiang-Gobi-1SceC9kkPPq/p.html" },
-    { id: "n08", date: "2026-12-06", src: "CGTN·Travel", title: "Living cultural system behind Chinese food in ancient times", link: "https://news.cgtn.com/news/2026-12-06/Living-cultural-system-behind-Chinese-food-in-ancient-times-1SEcMkLUT72/p.html" },
-    { id: "n09", date: "2026-11-11", src: "CGTN·Travel", title: "Renting a bike? Here’s What to Say in Mandarin", link: "https://news.cgtn.com/news/2026-11-11/Renting-a-bike-Here-s-What-to-Say-in-Mandarin-1RZcehX3EQg/p.html" },
-    { id: "n10", date: "2026-12-06", src: "CGTN·Business", title: "Kenya's UFAA holds billions in unclaimed assets", link: "https://newsaf.cgtn.com/news/2026-12-06/Kenya-s-UFAA-holds-billions-in-unclaimed-assets-1SEDvQKtGeY/p.html" },
-    { id: "n11", date: "2026-11-30", src: "CGTN·Business", title: "New 301 tariff will again be in vain", link: "https://news.cgtn.com/news/2026-11-30/New-301-tariff-will-again-be-in-vain-1SuJFU56mEo/p.html" },
-    { id: "n12", date: "2026-11-22", src: "CGTN·Business", title: "China rolls out policy package to stabilize market and expectations", link: "https://news.cgtn.com/news/2026-11-22/China-rolls-out-policy-package-to-stabilize-market-and-expectations-1ShDFzCbgqc/p.html" },
-    { id: "n13", date: "2026-12-06", src: "CGTN·China", title: "Type 055 destroyer named 'Zhuhai' to open at Airshow China", link: "https://news.cgtn.com/news/2026-12-06/Type-055-destroyer-to-open-at-Airshow-China-named-Zhuhai--1SEuNa2YNGg/p.html" },
-    { id: "n14", date: "2026-12-06", src: "CGTN·China", title: "South African researcher urges G20 to address global development gaps", link: "https://news.cgtn.com/news/2026-12-06/South-African-researcher-urges-G20-to-address-global-development-gaps-1SEzlWSLbyM/p.html" },
-    { id: "n15", date: "2026-12-04", src: "CGTN·China", title: "German foreign minister to visit China", link: "https://news.cgtn.com/news/2026-12-04/German-foreign-minister-to-visit-China-1SBhgFi6wms/p.html" }
+    { id: "n01", date: "2026-11-14", src: "CGTN·Sports", title: "Dakar 2026 closes as Africa's historic first Olympic event ends", link: "https://news.cgtn.com/news/2026-11-14/Dakar-2026-closes-as-Africa-s-historic-first-Olympic-event-ends-1S3SXhztBfy/p.html" },
+    { id: "n02", date: "2026-11-30", src: "CGTN·Sports", title: "China loses overtime thriller to Lebanon in FIBA World Cup qualifying", link: "https://news.cgtn.com/news/2026-11-30/China-loses-overtime-thriller-to-Lebanon-in-FIBA-World-Cup-qualifying-1Suj4ne5cnC/p.html" },
+    { id: "n03", date: "2026-10-17", src: "CGTN·Sports", title: "Shanghai Sharks rout Shenzhen Leopards 102-68 as Russell scores 21", link: "https://news.cgtn.com/news/2026-10-17/Shanghai-Sharks-rout-Shenzhen-Leopards-102-68-as-Russell-scores-21-1Rjc9oyETu0/p.html" },
+    { id: "n04", date: "2026-11-30", src: "CGTN·Culture", title: "Cultural event marking 55 years of China-Türkiye ties held in Istanbul", link: "https://news.cgtn.com/news/2026-11-30/Cultural-event-marking-55-years-of-China-T-rkiye-ties-held-in-Istanbul-1SuHQt5gxMI/p.html" },
+    { id: "n05", date: "2026-12-07", src: "CGTN·Culture", title: "HIIFF 2026: Locarno artistic director sees vitality in Chinese cinema", link: "https://news.cgtn.com/news/2026-12-07/HIIFF-2026-Locarno-artistic-director-sees-vitality-in-Chinese-cinema-1SFVpydfUeA/p.html" },
+    { id: "n06", date: "2026-11-26", src: "CGTN·Culture", title: "Following the seasons: The wisdom of Xinjiang's Kazakh herders", link: "https://news.cgtn.com/news/2026-11-26/Following-the-seasons-The-wisdom-of-Xinjiang-s-Kazakh-herders-1SnZanWEJs4/p.html" },
+    { id: "n07", date: "2026-11-25", src: "CGTN·Travel", title: "Floral headdress trend brings new life to historic fishing village", link: "https://news.cgtn.com/news/2026-11-25/Floral-headdress-trend-brings-new-life-to-historic-fishing-village-1SmncVzrhkI/p.html" },
+    { id: "n08", date: "2026-12-03", src: "CGTN·Travel", title: "In Chengkan, a 600-year-old fish lantern parade lives on", link: "https://news.cgtn.com/news/2026-12-03/In-Chengkan-a-600-year-old-fish-lantern-parade-lives-on-1SzdLgmrjgc/p.html" },
+    { id: "n09", date: "2026-11-07", src: "CGTN·Travel", title: "What global mayors want to learn from manufacturing powerhouse Ningbo", link: "https://news.cgtn.com/news/2026-11-07/What-global-mayors-want-to-learn-from-manufacturing-powerhouse-Ningbo-1RSx3TM3Fxm/p.html" },
+    { id: "n10", date: "2026-12-07", src: "CGTN·Business", title: "China's growing service sector reflects an evolving economy", link: "https://news.cgtn.com/news/2026-12-07/China-s-growing-service-sector-reflects-an-evolving-economy-1SGnwCPxuZq/p.html" },
+    { id: "n11", date: "2026-12-01", src: "CGTN·Business", title: "Commerce ministry 'firmly opposes' US business advisory on China", link: "https://news.cgtn.com/news/2026-12-01/Chinese-commerce-ministry-firmly-opposes-US-business-advisory-on-China-1SwKUmKhQHK/p.html" },
+    { id: "n12", date: "2026-11-23", src: "CGTN·Business", title: "EU Chamber in China: China-EU dialogue needs tangible results", link: "https://news.cgtn.com/news/2026-11-23/EU-Chamber-in-China-China-EU-dialogue-needs-tangible-results-1SjbMaUqW1G/p.html" },
+    { id: "n13", date: "2026-12-07", src: "CGTN·China", title: "Chinese, Pakistani workers team up along the Indus River", link: "https://news.cgtn.com/news/2026-12-07/Chinese-and-Pakistani-workers-team-up-along-the-Indus-1SGglBZ1HSo/p.html" },
+    { id: "n14", date: "2026-12-07", src: "CGTN·China", title: "CMG, IOC sign new cooperation agreement for 2028 Olympics", link: "https://news.cgtn.com/news/2026-12-07/CMG-IOC-sign-new-cooperation-agreement-for-2028-Olympics-1SGleidjrAA/p.html" },
+    { id: "n15", date: "2026-12-05", src: "CGTN·China", title: "Global video media forum calls for AI cooperation, shared growth", link: "https://news.cgtn.com/news/2026-12-05/Global-video-media-forum-calls-for-AI-cooperation-shared-growth-1SDjXzFuWEE/p.html" }
   ],
   readings: [
     {
