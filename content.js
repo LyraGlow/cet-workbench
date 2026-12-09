@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-08",
+  updated: "2026-12-09",
   news: [
     { id: "n01", date: "2026-11-14", src: "CGTN·Sports", title: "Dakar 2026 closes as Africa's historic first Olympic event ends", link: "https://news.cgtn.com/news/2026-11-14/Dakar-2026-closes-as-Africa-s-historic-first-Olympic-event-ends-1S3SXhztBfy/p.html" },
     { id: "n02", date: "2026-11-30", src: "CGTN·Sports", title: "China loses overtime thriller to Lebanon in FIBA World Cup qualifying", link: "https://news.cgtn.com/news/2026-11-30/China-loses-overtime-thriller-to-Lebanon-in-FIBA-World-Cup-qualifying-1Suj4ne5cnC/p.html" },
     { id: "n03", date: "2026-10-17", src: "CGTN·Sports", title: "Shanghai Sharks rout Shenzhen Leopards 102-68 as Russell scores 21", link: "https://news.cgtn.com/news/2026-10-17/Shanghai-Sharks-rout-Shenzhen-Leopards-102-68-as-Russell-scores-21-1Rjc9oyETu0/p.html" },
-    { id: "n04", date: "2026-11-30", src: "CGTN·Culture", title: "Cultural event marking 55 years of China-Türkiye ties held in Istanbul", link: "https://news.cgtn.com/news/2026-11-30/Cultural-event-marking-55-years-of-China-T-rkiye-ties-held-in-Istanbul-1SuHQt5gxMI/p.html" },
-    { id: "n05", date: "2026-12-07", src: "CGTN·Culture", title: "HIIFF 2026: Locarno artistic director sees vitality in Chinese cinema", link: "https://news.cgtn.com/news/2026-12-07/HIIFF-2026-Locarno-artistic-director-sees-vitality-in-Chinese-cinema-1SFVpydfUeA/p.html" },
-    { id: "n06", date: "2026-11-26", src: "CGTN·Culture", title: "Following the seasons: The wisdom of Xinjiang's Kazakh herders", link: "https://news.cgtn.com/news/2026-11-26/Following-the-seasons-The-wisdom-of-Xinjiang-s-Kazakh-herders-1SnZanWEJs4/p.html" },
-    { id: "n07", date: "2026-11-25", src: "CGTN·Travel", title: "Floral headdress trend brings new life to historic fishing village", link: "https://news.cgtn.com/news/2026-11-25/Floral-headdress-trend-brings-new-life-to-historic-fishing-village-1SmncVzrhkI/p.html" },
-    { id: "n08", date: "2026-12-03", src: "CGTN·Travel", title: "In Chengkan, a 600-year-old fish lantern parade lives on", link: "https://news.cgtn.com/news/2026-12-03/In-Chengkan-a-600-year-old-fish-lantern-parade-lives-on-1SzdLgmrjgc/p.html" },
-    { id: "n09", date: "2026-11-07", src: "CGTN·Travel", title: "What global mayors want to learn from manufacturing powerhouse Ningbo", link: "https://news.cgtn.com/news/2026-11-07/What-global-mayors-want-to-learn-from-manufacturing-powerhouse-Ningbo-1RSx3TM3Fxm/p.html" },
-    { id: "n10", date: "2026-12-07", src: "CGTN·Business", title: "China's growing service sector reflects an evolving economy", link: "https://news.cgtn.com/news/2026-12-07/China-s-growing-service-sector-reflects-an-evolving-economy-1SGnwCPxuZq/p.html" },
-    { id: "n11", date: "2026-12-01", src: "CGTN·Business", title: "Commerce ministry 'firmly opposes' US business advisory on China", link: "https://news.cgtn.com/news/2026-12-01/Chinese-commerce-ministry-firmly-opposes-US-business-advisory-on-China-1SwKUmKhQHK/p.html" },
-    { id: "n12", date: "2026-11-23", src: "CGTN·Business", title: "EU Chamber in China: China-EU dialogue needs tangible results", link: "https://news.cgtn.com/news/2026-11-23/EU-Chamber-in-China-China-EU-dialogue-needs-tangible-results-1SjbMaUqW1G/p.html" },
-    { id: "n13", date: "2026-12-07", src: "CGTN·China", title: "Chinese, Pakistani workers team up along the Indus River", link: "https://news.cgtn.com/news/2026-12-07/Chinese-and-Pakistani-workers-team-up-along-the-Indus-1SGglBZ1HSo/p.html" },
-    { id: "n14", date: "2026-12-07", src: "CGTN·China", title: "CMG, IOC sign new cooperation agreement for 2028 Olympics", link: "https://news.cgtn.com/news/2026-12-07/CMG-IOC-sign-new-cooperation-agreement-for-2028-Olympics-1SGleidjrAA/p.html" },
-    { id: "n15", date: "2026-12-05", src: "CGTN·China", title: "Global video media forum calls for AI cooperation, shared growth", link: "https://news.cgtn.com/news/2026-12-05/Global-video-media-forum-calls-for-AI-cooperation-shared-growth-1SDjXzFuWEE/p.html" }
+    { id: "n04", date: "2026-12-05", src: "CGTN·Culture", title: "The Queen's Sword: A 3,000-year-old vision of home, state and peace", link: "https://news.cgtn.com/news/2026-12-05/The-Queen-s-Sword-A-3-000-year-old-vision-of-home-state-and-peace-1SCXHJcSI3C/p.html" },
+    { id: "n05", date: "2026-12-07", src: "CGTN·Culture", title: "Artists, traditional arts masters honored for Asia-Pacific exchange", link: "https://news.cgtn.com/news/2026-12-07/Artists-traditional-arts-masters-honored-for-Asia-Pacific-exchange-1SGiAguR9EQ/p.html" },
+    { id: "n06", date: "2026-11-26", src: "CGTN·Culture", title: "Squirrel Fish, the sweet-sour crown of Suzhou cuisine", link: "https://news.cgtn.com/news/2026-11-26/Squirrel-Fish-the-sweet-sour-crown-of-Suzhou-cuisine-1So0siYwRnq/p.html" },
+    { id: "n07", date: "2026-12-05", src: "CGTN·Travel", title: "Breathtaking sea of clouds engulfs Taihang Mountain road", link: "https://news.cgtn.com/news/2026-12-05/Breathtaking-sea-of-clouds-engulfs-Taihang-Mountain-road-1SBzwA0OMNO/p.html" },
+    { id: "n08", date: "2026-12-08", src: "CGTN·Travel", title: "Sunset over Chaohu Lake: One of China’s great freshwater lakes", link: "https://news.cgtn.com/news/2026-12-08/Sunset-over-Chaohu-Lake-One-of-China-s-great-freshwater-lakes-1SI2UrWUVna/p.html" },
+    { id: "n09", date: "2026-11-10", src: "CGTN·Travel", title: "INTERPOL operation nets 262 arrests in migrant smuggling crackdown", link: "https://newsaf.cgtn.com/news/2026-11-10/INTERPOL-operation-nets-262-arrests-in-migrant-smuggling-crackdown-1RXEsb3YCD6/p.html" },
+    { id: "n10", date: "2026-12-06", src: "CGTN·Business", title: "Kenya's UFAA holds billions in unclaimed assets", link: "https://newsaf.cgtn.com/news/2026-12-06/Kenya-s-UFAA-holds-billions-in-unclaimed-assets-1SEDvQKtGeY/p.html" },
+    { id: "n11", date: "2026-12-02", src: "CGTN·Business", title: "China Tech Weekly: Space, AI biotech, foldables", link: "https://news.cgtn.com/news/2026-12-02/China-Tech-Weekly-Space-AI-biotech-foldables-1SxYs4lIK0o/p.html" },
+    { id: "n12", date: "2026-11-30", src: "CGTN·Business", title: "China-US business exchanges see strong momentum in 2026", link: "https://news.cgtn.com/news/2026-11-30/China-US-business-exchanges-see-strong-momentum-in-2026-1SuDTRTFhWE/p.html" },
+    { id: "n13", date: "2026-12-08", src: "CGTN·China", title: "A Factory Through a Panoramic Lens: 9.2% Growth, Made Visible", link: "https://news.cgtn.com/news/2026-12-08/A-Factory-Through-a-Panoramic-Lens-9-2-Growth-Made-Visible-1SHAf9wuQ6c/p.html" },
+    { id: "n14", date: "2026-12-08", src: "CGTN·China", title: "Xi calls on China, Poland to open new chapter of friendly cooperation", link: "https://news.cgtn.com/news/2026-12-08/President-Xi-meets-Polish-PM-1SHWUkCuWSk/p.html" },
+    { id: "n15", date: "2026-12-08", src: "CGTN·China", title: "Mixed-media artist explores fusion of ceramics and painting", link: "https://news.cgtn.com/news/2026-12-08/Mixed-media-artist-explores-fusion-of-ceramics-and-painting-1SHMimA4yZi/p.html" }
   ],
   readings: [
     {
