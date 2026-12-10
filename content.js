@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-09",
+  updated: "2026-12-10",
   news: [
-    { id: "n01", date: "2026-11-14", src: "CGTN·Sports", title: "Dakar 2026 closes as Africa's historic first Olympic event ends", link: "https://news.cgtn.com/news/2026-11-14/Dakar-2026-closes-as-Africa-s-historic-first-Olympic-event-ends-1S3SXhztBfy/p.html" },
-    { id: "n02", date: "2026-11-30", src: "CGTN·Sports", title: "China loses overtime thriller to Lebanon in FIBA World Cup qualifying", link: "https://news.cgtn.com/news/2026-11-30/China-loses-overtime-thriller-to-Lebanon-in-FIBA-World-Cup-qualifying-1Suj4ne5cnC/p.html" },
-    { id: "n03", date: "2026-10-17", src: "CGTN·Sports", title: "Shanghai Sharks rout Shenzhen Leopards 102-68 as Russell scores 21", link: "https://news.cgtn.com/news/2026-10-17/Shanghai-Sharks-rout-Shenzhen-Leopards-102-68-as-Russell-scores-21-1Rjc9oyETu0/p.html" },
-    { id: "n04", date: "2026-12-05", src: "CGTN·Culture", title: "The Queen's Sword: A 3,000-year-old vision of home, state and peace", link: "https://news.cgtn.com/news/2026-12-05/The-Queen-s-Sword-A-3-000-year-old-vision-of-home-state-and-peace-1SCXHJcSI3C/p.html" },
-    { id: "n05", date: "2026-12-07", src: "CGTN·Culture", title: "Artists, traditional arts masters honored for Asia-Pacific exchange", link: "https://news.cgtn.com/news/2026-12-07/Artists-traditional-arts-masters-honored-for-Asia-Pacific-exchange-1SGiAguR9EQ/p.html" },
-    { id: "n06", date: "2026-11-26", src: "CGTN·Culture", title: "Squirrel Fish, the sweet-sour crown of Suzhou cuisine", link: "https://news.cgtn.com/news/2026-11-26/Squirrel-Fish-the-sweet-sour-crown-of-Suzhou-cuisine-1So0siYwRnq/p.html" },
-    { id: "n07", date: "2026-12-05", src: "CGTN·Travel", title: "Breathtaking sea of clouds engulfs Taihang Mountain road", link: "https://news.cgtn.com/news/2026-12-05/Breathtaking-sea-of-clouds-engulfs-Taihang-Mountain-road-1SBzwA0OMNO/p.html" },
-    { id: "n08", date: "2026-12-08", src: "CGTN·Travel", title: "Sunset over Chaohu Lake: One of China’s great freshwater lakes", link: "https://news.cgtn.com/news/2026-12-08/Sunset-over-Chaohu-Lake-One-of-China-s-great-freshwater-lakes-1SI2UrWUVna/p.html" },
-    { id: "n09", date: "2026-11-10", src: "CGTN·Travel", title: "INTERPOL operation nets 262 arrests in migrant smuggling crackdown", link: "https://newsaf.cgtn.com/news/2026-11-10/INTERPOL-operation-nets-262-arrests-in-migrant-smuggling-crackdown-1RXEsb3YCD6/p.html" },
-    { id: "n10", date: "2026-12-06", src: "CGTN·Business", title: "Kenya's UFAA holds billions in unclaimed assets", link: "https://newsaf.cgtn.com/news/2026-12-06/Kenya-s-UFAA-holds-billions-in-unclaimed-assets-1SEDvQKtGeY/p.html" },
-    { id: "n11", date: "2026-12-02", src: "CGTN·Business", title: "China Tech Weekly: Space, AI biotech, foldables", link: "https://news.cgtn.com/news/2026-12-02/China-Tech-Weekly-Space-AI-biotech-foldables-1SxYs4lIK0o/p.html" },
-    { id: "n12", date: "2026-11-30", src: "CGTN·Business", title: "China-US business exchanges see strong momentum in 2026", link: "https://news.cgtn.com/news/2026-11-30/China-US-business-exchanges-see-strong-momentum-in-2026-1SuDTRTFhWE/p.html" },
-    { id: "n13", date: "2026-12-08", src: "CGTN·China", title: "A Factory Through a Panoramic Lens: 9.2% Growth, Made Visible", link: "https://news.cgtn.com/news/2026-12-08/A-Factory-Through-a-Panoramic-Lens-9-2-Growth-Made-Visible-1SHAf9wuQ6c/p.html" },
-    { id: "n14", date: "2026-12-08", src: "CGTN·China", title: "Xi calls on China, Poland to open new chapter of friendly cooperation", link: "https://news.cgtn.com/news/2026-12-08/President-Xi-meets-Polish-PM-1SHWUkCuWSk/p.html" },
-    { id: "n15", date: "2026-12-08", src: "CGTN·China", title: "Mixed-media artist explores fusion of ceramics and painting", link: "https://news.cgtn.com/news/2026-12-08/Mixed-media-artist-explores-fusion-of-ceramics-and-painting-1SHMimA4yZi/p.html" }
+    { id: "n01", date: "2026-11-08", src: "CGTN·Sports", title: "China's Liao sweeps women's 86kg gold medals, breaks two world records", link: "https://news.cgtn.com/news/2026-11-08/China-s-Liao-sweeps-women-s-86kg-gold-medals-breaks-two-world-records-1RTGV4B2DTi/p.html" },
+    { id: "n02", date: "2026-11-22", src: "CGTN·Sports", title: "Hong Kong Bulls and Jiangxi Daqian pull off CBA Club Cup upsets", link: "https://news.cgtn.com/news/2026-11-22/Hong-Kong-Bulls-and-Jiangxi-Daqian-pull-off-CBA-Club-Cup-upsets-1SgZuoeY4da/p.html" },
+    { id: "n03", date: "2026-10-20", src: "CGTN·Sports", title: "China off to flying start as Cui wins first gold at Asian Para Games", link: "https://news.cgtn.com/news/2026-10-20/China-off-to-flying-start-as-Cui-wins-first-gold-at-Asian-Para-Games-1Rogsl5mDL2/p.html" },
+    { id: "n04", date: "2026-12-05", src: "CGTN·Culture", title: "The Queen’s Sword: No world beyond our own", link: "https://news.cgtn.com/news/2026-12-05/The-Queen-s-Sword-No-world-beyond-our-own-1SCWVdAleMM/p.html" },
+    { id: "n05", date: "2026-12-07", src: "CGTN·Culture", title: "Tashi Nutsong’s Sun-filled Journey Home from School", link: "https://news.cgtn.com/news/2026-12-07/Tashi-Nutsong-s-Sun-filled-Journey-Home-from-School-1SGqjAGY4Ja/p.html" },
+    { id: "n06", date: "2026-12-01", src: "CGTN·Culture", title: "Chinese cuisine entering UNESCO's Intangible Cultural Heritage List", link: "https://news.cgtn.com/news/2026-12-01/Chinese-cuisine-entering-UNESCO-s-Intangible-Cultural-Heritage-List-1Swn3FsufAs/p.html" },
+    { id: "n07", date: "2026-11-26", src: "CGTN·Travel", title: "Thanksgiving travel rush amid flight disruptions", link: "https://newsus.cgtn.com/news/2026-11-26/Thanksgiving-travel-rush-amid-flight-disruptions-1SlReMtm0pi/p.html" },
+    { id: "n08", date: "2026-12-06", src: "CGTN·Travel", title: "Living cultural system behind Chinese food in ancient times", link: "https://news.cgtn.com/news/2026-12-06/Living-cultural-system-behind-Chinese-food-in-ancient-times-1SEcMkLUT72/p.html" },
+    { id: "n09", date: "2026-11-15", src: "CGTN·Travel", title: "Inside Suzhou: Where history meets modern charm", link: "https://news.cgtn.com/news/2026-11-15/Inside-Suzhou-Where-history-meets-modern-charm-1S5O7vPnWQE/p.html" },
+    { id: "n10", date: "2026-12-09", src: "CGTN·Business", title: "South Africa's first zero-tariff fresh cherries enter Chinese market", link: "https://news.cgtn.com/news/2026-12-09/South-Africa-s-first-zero-tariff-fresh-cherries-enter-Chinese-market-1SJk6NB7H4A/p.html" },
+    { id: "n11", date: "2026-12-04", src: "CGTN·Business", title: "OECD lifts 2026 China growth forecast to 4.6%", link: "https://news.cgtn.com/news/2026-12-04/news-1SBpHY5S8Mw/p.html" },
+    { id: "n12", date: "2026-12-03", src: "CGTN·Business", title: "A trade corridor: How China-Laos rail reshapes regional trade", link: "https://news.cgtn.com/news/2026-12-03/A-corridor-How-a-railway-is-rewiring-China-Laos-trade-and-beyond-1SzzD9RpmJq/p.html" },
+    { id: "n13", date: "2026-12-09", src: "CGTN·China", title: "Mainland criticizes Taiwan regional leader's defense buildup remarks", link: "https://news.cgtn.com/news/2026-12-09/Mainland-criticizes-Taiwan-regional-leader-s-defense-buildup-remarks-1SJotDFOafm/p.html" },
+    { id: "n14", date: "2026-12-10", src: "CGTN·China", title: "Despite tariffs, Chinese EVs still making their way onto US roads", link: "https://newsus.cgtn.com/news/2026-12-10/Despite-tariffs-Chinese-EVs-still-making-their-way-onto-US-roads-1SKb2gADVhS/p.html" },
+    { id: "n15", date: "2026-12-09", src: "CGTN·China", title: "BRICS forum in Xiamen highlights cooperation, shared development", link: "https://news.cgtn.com/news/2026-12-09/BRICS-forum-in-Xiamen-highlights-cooperation-shared-development-1SJo9mLIBuo/p.html" }
   ],
   readings: [
     {
