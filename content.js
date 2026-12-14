@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-13",
+  updated: "2026-12-14",
   news: [
-    { id: "n01", date: "2026-10-31", src: "CGTN·Sports", title: "Kane's Ballon d'Or: Goals, glory, or the story?", link: "https://news.cgtn.com/news/2026-10-31/Kane-s-Ballon-d-Or-Goals-glory-or-the-story--1RGpORdjj1u/p.html" },
-    { id: "n02", date: "2026-12-05", src: "CGTN·Sports", title: "China clinch Yongchuan title with dominant win over Malawi", link: "https://news.cgtn.com/news/2026-12-05/China-clinch-Yongchuan-title-with-dominant-win-over-Malawi-1SCyiAR0shy/p.html" },
-    { id: "n03", date: "2026-11-09", src: "CGTN·Sports", title: "Chasing limits at 4,600m: The race across Siguniang Mountain", link: "https://news.cgtn.com/news/2026-11-09/Chasing-limits-at-4-600m-The-race-across-Siguniang-Mountain-1RUlOhMTlAc/p.html" },
-    { id: "n04", date: "2026-12-05", src: "CGTN·Culture", title: "Discover the rituals behind Chinese food in ancient times", link: "https://news.cgtn.com/news/2026-12-05/Discover-the-rituals-behind-Chinese-food-in-ancient-times-1SCAlVqwPio/p.html" },
-    { id: "n05", date: "2026-12-10", src: "CGTN·Culture", title: "A journey of mutual discovery", link: "https://news.cgtn.com/news/2026-12-10/A-journey-of-mutual-discovery-1SLhPkgOgaA/p.html" },
-    { id: "n06", date: "2026-12-06", src: "CGTN·Culture", title: "Maritime Silk Road cultural exchange event held in Guangdong", link: "https://news.cgtn.com/news/2026-12-06/Maritime-Silk-Road-cultural-exchange-event-held-in-Guangdong-1SEGbTqHbvG/p.html" },
-    { id: "n07", date: "2026-12-02", src: "CGTN·Travel", title: "Waking Up with Hefei: Inside Sifang Morning Market", link: "https://news.cgtn.com/news/2026-12-02/Waking-Up-with-Hefei-Inside-Sifang-Morning-Market-1SvgXCEy81O/p.html" },
-    { id: "n08", date: "2026-12-10", src: "CGTN·Travel", title: "New research sheds light on a Sanxingdui ritual scene", link: "https://news.cgtn.com/news/2026-12-10/New-research-sheds-light-on-a-Sanxingdui-ritual-scene-1SKX2VkYW0o/p.html" },
-    { id: "n09", date: "2026-12-02", src: "CGTN·Travel", title: "Arxan's Unfrozen River: Dry-suit floating amid winter snow and rime", link: "https://news.cgtn.com/news/2026-12-02/Arxan-s-Unfrozen-River-Dry-suit-floating-amid-winter-snow-and-rime-1SxRazCTyhi/p.html" },
-    { id: "n10", date: "2026-12-12", src: "CGTN·Business", title: "How new quality productive forces are transforming China's economy", link: "https://news.cgtn.com/news/2026-12-12/How-new-quality-productive-forces-are-transforming-China-s-economy-1SOCmKOD79e/p.html" },
-    { id: "n11", date: "2026-12-12", src: "CGTN·Business", title: "Quick charge, long chain: What G20 energy cooperation really means", link: "https://news.cgtn.com/news/2026-12-12/Quick-charge-long-chain-What-G20-energy-cooperation-really-means-1SODC78sJY4/p.html" },
-    { id: "n12", date: "2026-12-04", src: "CGTN·Business", title: "Cameroon's economy projected to grow by 3.6% in 2027", link: "https://newsaf.cgtn.com/news/2026-12-04/Cameroon-s-economy-projected-to-grow-by-3-6-in-2027-1SBh3U6Wego/p.html" },
-    { id: "n13", date: "2026-12-13", src: "CGTN·China", title: "Creative team reflects on “Mount Everest: Beyond the Clouds”", link: "https://newsus.cgtn.com/news/2026-12-13/Creative-team-reflects-on-Mount-Everest-Beyond-the-Clouds--1SPjxL5LJEA/p.html" },
-    { id: "n14", date: "2026-12-12", src: "CGTN·China", title: "Winter spectacle: A snowy wonderland above the clouds", link: "https://news.cgtn.com/news/2026-12-12/Winter-spectacle-A-snowy-wonderland-above-the-clouds-1SOcbFFu0w0/p.html" },
-    { id: "n15", date: "2026-12-12", src: "CGTN·China", title: "TURNING COMMITMENTS INTO ACTION", link: "https://news.cgtn.com/news/2026-12-12/TURNING-COMMITMENTS-INTO-ACTION--1SOfRqEvHva/p.html" }
+    { id: "n01", date: "2026-10-29", src: "CGTN·Sports", title: "WTT Champions Montpellier: Wang edges Goda, Zhou stages comeback", link: "https://news.cgtn.com/news/2026-10-29/WTT-Champions-Montpellier-Wang-edges-Goda-Zhou-stages-comeback-1RDbvmRe8Lu/p.html" },
+    { id: "n02", date: "2026-12-04", src: "CGTN·Sports", title: "One skip at a time: South African 'rope runner' takes on Shanghai", link: "https://news.cgtn.com/news/2026-12-04/One-skip-at-a-time-South-African-rope-runner-takes-on-Shanghai-1SzElZ48qC4/p.html" },
+    { id: "n03", date: "2026-10-30", src: "CGTN·Sports", title: "Xi's special envoy to attend 4th Youth Olympic Games opening", link: "https://news.cgtn.com/news/2026-10-30/Xi-s-special-envoy-to-attend-4th-Youth-Olympic-Games-opening-1RFelwev0sg/p.html" },
+    { id: "n04", date: "2026-12-05", src: "CGTN·Culture", title: "The Queen's Sword: A 3,000-year-old vision of home, state and peace", link: "https://news.cgtn.com/news/2026-12-05/The-Queen-s-Sword-A-3-000-year-old-vision-of-home-state-and-peace-1SCXHJcSI3C/p.html" },
+    { id: "n05", date: "2026-12-11", src: "CGTN·Culture", title: "Qingdao and Miami: A sister-city connection", link: "https://news.cgtn.com/news/2026-12-11/Qingdao-and-Miami-A-sister-city-connection-1SMU9fHkx9u/p.html" },
+    { id: "n06", date: "2026-12-05", src: "CGTN·Culture", title: "The Queen’s Sword: No world beyond our own", link: "https://news.cgtn.com/news/2026-12-05/The-Queen-s-Sword-No-world-beyond-our-own-1SCWVdAleMM/p.html" },
+    { id: "n07", date: "2026-11-23", src: "CGTN·Travel", title: "Collecting Nature’s Hues in Nyingchi", link: "https://news.cgtn.com/news/2026-11-23/Collecting-Nature-s-Hues-in-Nyingchi-1SiTPlXgftK/p.html" },
+    { id: "n08", date: "2026-12-09", src: "CGTN·Travel", title: "The Artistry of Stone, Wood, and Brick in Huizhou", link: "https://news.cgtn.com/news/2026-12-09/The-Artistry-of-Stone-Wood-and-Brick-in-Huizhou-1RKffvjy4E0/p.html" },
+    { id: "n09", date: "2026-11-23", src: "CGTN·Travel", title: "Western-style gates showcase architectural fusion at Beijing temple", link: "https://news.cgtn.com/news/2026-11-23/Western-style-gates-showcase-architectural-fusion-at-Beijing-temple-1Sj7skp9y5W/p.html" },
+    { id: "n10", date: "2026-12-11", src: "CGTN·Business", title: "As some build walls, China’s 25 WTO years back its open trade pledge", link: "https://news.cgtn.com/news/2026-12-11/As-some-build-walls-China-s-25-WTO-years-back-its-open-trade-pledge-1SMMhLuFS0M/p.html" },
+    { id: "n11", date: "2026-12-11", src: "CGTN·Business", title: "Graphics: Key shifts at the 2026 Central Economic Work Conference", link: "https://news.cgtn.com/news/2026-12-11/Graphics-Key-shifts-at-the-2026-Central-Economic-Work-Conference-1SN73l94ebe/p.html" },
+    { id: "n12", date: "2026-12-07", src: "CGTN·Business", title: "Xi chairs CPC leadership meeting on 2027 economic work, Party conduct", link: "https://news.cgtn.com/news/2026-12-07/Xi-chairs-CPC-leadership-meeting-on-2027-economic-work-Party-conduct-1SG9tvvxTUc/p.html" },
+    { id: "n13", date: "2026-12-11", src: "CGTN·China", title: "China expands AI agenda to jobs, industry and security", link: "https://news.cgtn.com/news/2026-12-11/China-expands-AI-agenda-to-jobs-industry-and-security-1SNjdEY0aCA/p.html" },
+    { id: "n14", date: "2026-12-11", src: "CGTN·China", title: "Chinese premier chairs State Council executive meeting", link: "https://news.cgtn.com/news/2026-12-11/Chinese-premier-chairs-State-Council-executive-meeting-1SNcADcbHoY/p.html" },
+    { id: "n15", date: "2026-12-11", src: "CGTN·China", title: "Defenders of a historical verdict", link: "https://news.cgtn.com/news/2026-12-11/Defenders-of-a-historical-verdict--1SMOORl3ESQ/p.html" }
   ],
   readings: [
     {
