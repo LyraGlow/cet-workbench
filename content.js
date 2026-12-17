@@ -1,7 +1,7 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   news: [
     { id: "n01", date: "2026-10-26", src: "CGTN·Sports", title: "Zou Jingyuan wins parallel bars gold as gymnastics worlds conclude", link: "https://news.cgtn.com/news/2026-10-26/Zou-Jingyuan-wins-parallel-bars-gold-as-gymnastics-worlds-conclude-1Ryd2B15SBG/p.html" },
     { id: "n02", date: "2026-11-23", src: "CGTN·Sports", title: "CAF backs Infantino for fourth term as FIFA Chief", link: "https://newsaf.cgtn.com/news/2026-11-23/CAF-backs-Infantino-for-fourth-term-as-FIFA-Chief--1SjlyMK7lLy/p.html" },
