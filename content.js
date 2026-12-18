@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-17",
+  updated: "2026-12-18",
   news: [
-    { id: "n01", date: "2026-10-26", src: "CGTN·Sports", title: "Zou Jingyuan wins parallel bars gold as gymnastics worlds conclude", link: "https://news.cgtn.com/news/2026-10-26/Zou-Jingyuan-wins-parallel-bars-gold-as-gymnastics-worlds-conclude-1Ryd2B15SBG/p.html" },
-    { id: "n02", date: "2026-11-23", src: "CGTN·Sports", title: "CAF backs Infantino for fourth term as FIFA Chief", link: "https://newsaf.cgtn.com/news/2026-11-23/CAF-backs-Infantino-for-fourth-term-as-FIFA-Chief--1SjlyMK7lLy/p.html" },
-    { id: "n03", date: "2026-11-01", src: "CGTN·Sports", title: "Dakar 2026 Youth Olympics opens in historic first for Africa", link: "https://news.cgtn.com/news/2026-11-01/Dakar-2026-Youth-Olympics-opens-in-historic-first-for-Africa-1RI7RVnWsDu/p.html" },
-    { id: "n04", date: "2026-12-05", src: "CGTN·Culture", title: "AI film gala set to open at Hainan film festival", link: "https://news.cgtn.com/news/2026-12-05/AI-film-gala-set-to-open-at-Hainan-film-festival-1SCVg18MH96/p.html" },
-    { id: "n05", date: "2026-12-09", src: "CGTN·Culture", title: "One voice, two cultures", link: "https://news.cgtn.com/news/2026-12-09/One-voice-two-cultures-1SBP4Sos0rm/p.html" },
-    { id: "n06", date: "2026-12-06", src: "CGTN·Culture", title: "Living cultural system behind Chinese food in ancient times", link: "https://news.cgtn.com/news/2026-12-06/Living-cultural-system-behind-Chinese-food-in-ancient-times-1SEcMkLUT72/p.html" },
-    { id: "n07", date: "2026-11-23", src: "CGTN·Travel", title: "Golden Fields and Living Crafts - the Colors of Shannan", link: "https://news.cgtn.com/news/2026-11-23/Golden-Fields-and-Living-Crafts-the-Colors-of-Shannan-1SevhSlA9DW/p.html" },
-    { id: "n08", date: "2026-12-07", src: "CGTN·Travel", title: "Around the world in one afternoon: Beijing World Park", link: "https://news.cgtn.com/news/2026-12-07/Around-the-world-in-one-afternoon-Beijing-World-Park-1SGcmGDKLu0/p.html" },
-    { id: "n09", date: "2026-11-25", src: "CGTN·Travel", title: "Floral headdress trend brings new life to historic fishing village", link: "https://news.cgtn.com/news/2026-11-25/Floral-headdress-trend-brings-new-life-to-historic-fishing-village-1SmncVzrhkI/p.html" },
-    { id: "n10", date: "2026-12-11", src: "CGTN·Business", title: "What's next for China's economy in 2027?", link: "https://news.cgtn.com/news/2026-12-11/What-s-next-for-China-s-economy-in-2027--1SN79FGBwzK/p.html" },
-    { id: "n11", date: "2026-12-15", src: "CGTN·Business", title: "Graphics | China's Jan.-Nov. economy: New drivers, resilient trade", link: "https://news.cgtn.com/news/2026-12-15/Graphics-China-s-Jan-Nov-economy-New-drivers-resilient-trade-1STfDTV3GYU/p.html" },
-    { id: "n12", date: "2026-12-09", src: "CGTN·Business", title: "BizDataDive: Asian New Yorkers fuel city's economic engine", link: "https://news.cgtn.com/news/2026-12-09/BizDataDive-Asian-New-Yorkers-fuel-city-s-economic-engine-1SJOAMFWdxe/p.html" },
-    { id: "n13", date: "2026-12-15", src: "CGTN·China", title: "How can the G20 boost global economic growth through cooperation?", link: "https://news.cgtn.com/news/2026-12-15/How-can-the-G20-boost-global-economic-growth-through-cooperation--1STCitMuaVq/p.html" },
-    { id: "n14", date: "2026-12-15", src: "CGTN·China", title: "How a Pakistani astronaut became part of the Shenzhou-24 crew", link: "https://news.cgtn.com/news/2026-12-15/How-a-Pakistani-astronaut-became-part-of-the-Shenzhou-24-crew-1SRvG4IddOo/p.html" },
-    { id: "n15", date: "2026-12-15", src: "CGTN·China", title: "Xi urges China-UK cooperation in finance, biomedicine, new energy, AI", link: "https://news.cgtn.com/news/2026-12-15/President-Xi-meets-British-PM-Burnham-in-Miami-1SSQqpXb4Pu/p.html" }
+    { id: "n01", date: "2026-11-27", src: "CGTN·Sports", title: "China routs Fiji to reach U17 World Cup knockout stage", link: "https://news.cgtn.com/news/2026-11-27/China-routs-Fiji-to-reach-U17-World-Cup-knockout-stage-1SpimUbMygE/p.html" },
+    { id: "n02", date: "2026-10-28", src: "CGTN·Sports", title: "China says it takes note of Mbappe's apology over China remarks", link: "https://news.cgtn.com/news/2026-10-28/China-says-it-takes-note-of-Mbappe-s-apology-over-China-remarks-1RBUuLd1e9O/p.html" },
+    { id: "n03", date: "2026-10-26", src: "CGTN·Sports", title: "Chen Yi crowned in women's singles at table tennis Asian Championships", link: "https://news.cgtn.com/news/2026-10-26/Chen-Yi-crowned-in-women-s-singles-at-table-tennis-Asian-Championships-1RydnRZWy7C/p.html" },
+    { id: "n04", date: "2026-12-04", src: "CGTN·Culture", title: "From screen to street: How hit dramas are redrawing China's travel map", link: "https://news.cgtn.com/news/2026-12-04/From-screen-to-street-How-hit-dramas-are-redrawing-China-s-travel-map-1SBvdPnEGcw/p.html" },
+    { id: "n05", date: "2026-12-11", src: "CGTN·Culture", title: "A classic Kunqu reimagined for the modern stage", link: "https://news.cgtn.com/news/2026-12-11/A-classic-Kunqu-reimagined-for-the-modern-stage-1SMEw2DzYly/p.html" },
+    { id: "n06", date: "2026-12-07", src: "CGTN·Culture", title: "Blue carpet, global voices: Hainan film festival opens", link: "https://news.cgtn.com/news/2026-12-07/Blue-carpet-global-voices-Hainan-film-festival-opens-1SG7rZVe5Xy/p.html" },
+    { id: "n07", date: "2026-12-08", src: "CGTN·Travel", title: "From Anhui to the world: Wuhu Port", link: "https://news.cgtn.com/news/2026-12-08/From-Anhui-to-the-world-Wuhu-Port-1SIetv3676g/p.html" },
+    { id: "n08", date: "2026-12-08", src: "CGTN·Travel", title: "When an SUV takes to the water", link: "https://news.cgtn.com/news/2026-12-08/When-an-SUV-takes-to-the-water-1SIgb2PhfIQ/p.html" },
+    { id: "n09", date: "2026-11-30", src: "CGTN·Travel", title: "Persimmons and birds: A gentle glimpse of harmony in nature", link: "https://news.cgtn.com/news/2026-11-30/Persimmons-and-birds-A-gentle-glimpse-of-harmony-in-nature-1SuzCYKYkyQ/p.html" },
+    { id: "n10", date: "2026-12-14", src: "CGTN·Business", title: "BizFocus Ep.147: Code and the kiln's glow", link: "https://news.cgtn.com/news/2026-12-14/BizFocus-Ep-147-Code-and-the-kiln-s-glow-1SMFXbT4JBC/p.html" },
+    { id: "n11", date: "2026-12-14", src: "CGTN·Business", title: "China to work with all countries for mutual success, shared prosperity", link: "https://news.cgtn.com/news/2026-12-14/China-to-work-with-all-countries-for-mutual-success-shared-prosperity-1SSizFwvWYE/p.html" },
+    { id: "n12", date: "2026-12-10", src: "CGTN·Business", title: "Graphics: China's trade surges 25 years after WTO entry", link: "https://news.cgtn.com/news/2026-12-10/Graphics-China-s-trade-surges-25-years-after-WTO-entry-1SLhl9GwG8E/p.html" },
+    { id: "n13", date: "2026-12-17", src: "CGTN·China", title: "Senior Chinese official attends Thai royal cremation ceremony", link: "https://news.cgtn.com/news/2026-12-17/Senior-Chinese-official-attends-Thai-royal-cremation-ceremony--1SWjuq2cF3y/p.html" },
+    { id: "n14", date: "2026-12-16", src: "CGTN·China", title: "'Once Upon a Time in the Middle East' joins Oscar shortlist", link: "https://news.cgtn.com/news/2026-12-16/-Once-Upon-a-Time-in-the-Middle-East-joins-Oscar-shortlist-1SV7KFH2ZfG/p.html" },
+    { id: "n15", date: "2026-12-15", src: "CGTN·China", title: "Home runners sweep four Group 1 titles as Ka Ying Rising makes history", link: "https://news.cgtn.com/news/2026-12-15/Home-runners-sweep-four-Group-1-titles-as-Ka-Ying-Rising-makes-history-1STnFBlomxW/p.html" }
   ],
   readings: [
     {
