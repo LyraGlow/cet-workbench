@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-18",
+  updated: "2026-12-19",
   news: [
-    { id: "n01", date: "2026-11-27", src: "CGTN·Sports", title: "China routs Fiji to reach U17 World Cup knockout stage", link: "https://news.cgtn.com/news/2026-11-27/China-routs-Fiji-to-reach-U17-World-Cup-knockout-stage-1SpimUbMygE/p.html" },
-    { id: "n02", date: "2026-10-28", src: "CGTN·Sports", title: "China says it takes note of Mbappe's apology over China remarks", link: "https://news.cgtn.com/news/2026-10-28/China-says-it-takes-note-of-Mbappe-s-apology-over-China-remarks-1RBUuLd1e9O/p.html" },
-    { id: "n03", date: "2026-10-26", src: "CGTN·Sports", title: "Chen Yi crowned in women's singles at table tennis Asian Championships", link: "https://news.cgtn.com/news/2026-10-26/Chen-Yi-crowned-in-women-s-singles-at-table-tennis-Asian-Championships-1RydnRZWy7C/p.html" },
-    { id: "n04", date: "2026-12-04", src: "CGTN·Culture", title: "From screen to street: How hit dramas are redrawing China's travel map", link: "https://news.cgtn.com/news/2026-12-04/From-screen-to-street-How-hit-dramas-are-redrawing-China-s-travel-map-1SBvdPnEGcw/p.html" },
-    { id: "n05", date: "2026-12-11", src: "CGTN·Culture", title: "A classic Kunqu reimagined for the modern stage", link: "https://news.cgtn.com/news/2026-12-11/A-classic-Kunqu-reimagined-for-the-modern-stage-1SMEw2DzYly/p.html" },
-    { id: "n06", date: "2026-12-07", src: "CGTN·Culture", title: "Blue carpet, global voices: Hainan film festival opens", link: "https://news.cgtn.com/news/2026-12-07/Blue-carpet-global-voices-Hainan-film-festival-opens-1SG7rZVe5Xy/p.html" },
-    { id: "n07", date: "2026-12-08", src: "CGTN·Travel", title: "From Anhui to the world: Wuhu Port", link: "https://news.cgtn.com/news/2026-12-08/From-Anhui-to-the-world-Wuhu-Port-1SIetv3676g/p.html" },
-    { id: "n08", date: "2026-12-08", src: "CGTN·Travel", title: "When an SUV takes to the water", link: "https://news.cgtn.com/news/2026-12-08/When-an-SUV-takes-to-the-water-1SIgb2PhfIQ/p.html" },
-    { id: "n09", date: "2026-11-30", src: "CGTN·Travel", title: "Persimmons and birds: A gentle glimpse of harmony in nature", link: "https://news.cgtn.com/news/2026-11-30/Persimmons-and-birds-A-gentle-glimpse-of-harmony-in-nature-1SuzCYKYkyQ/p.html" },
-    { id: "n10", date: "2026-12-14", src: "CGTN·Business", title: "BizFocus Ep.147: Code and the kiln's glow", link: "https://news.cgtn.com/news/2026-12-14/BizFocus-Ep-147-Code-and-the-kiln-s-glow-1SMFXbT4JBC/p.html" },
-    { id: "n11", date: "2026-12-14", src: "CGTN·Business", title: "China to work with all countries for mutual success, shared prosperity", link: "https://news.cgtn.com/news/2026-12-14/China-to-work-with-all-countries-for-mutual-success-shared-prosperity-1SSizFwvWYE/p.html" },
-    { id: "n12", date: "2026-12-10", src: "CGTN·Business", title: "Graphics: China's trade surges 25 years after WTO entry", link: "https://news.cgtn.com/news/2026-12-10/Graphics-China-s-trade-surges-25-years-after-WTO-entry-1SLhl9GwG8E/p.html" },
-    { id: "n13", date: "2026-12-17", src: "CGTN·China", title: "Senior Chinese official attends Thai royal cremation ceremony", link: "https://news.cgtn.com/news/2026-12-17/Senior-Chinese-official-attends-Thai-royal-cremation-ceremony--1SWjuq2cF3y/p.html" },
-    { id: "n14", date: "2026-12-16", src: "CGTN·China", title: "'Once Upon a Time in the Middle East' joins Oscar shortlist", link: "https://news.cgtn.com/news/2026-12-16/-Once-Upon-a-Time-in-the-Middle-East-joins-Oscar-shortlist-1SV7KFH2ZfG/p.html" },
-    { id: "n15", date: "2026-12-15", src: "CGTN·China", title: "Home runners sweep four Group 1 titles as Ka Ying Rising makes history", link: "https://news.cgtn.com/news/2026-12-15/Home-runners-sweep-four-Group-1-titles-as-Ka-Ying-Rising-makes-history-1STnFBlomxW/p.html" }
+    { id: "n01", date: "2026-12-18", src: "CGTN·Sports", title: "The sports moments of 2026 we can't forget", link: "https://news.cgtn.com/news/2026-12-18/The-sports-moments-of-2026-we-can-t-forget-1SYfy5kl5VC/p.html" },
+    { id: "n02", date: "2026-11-23", src: "CGTN·Sports", title: "CAF backs Infantino for fourth term as FIFA Chief", link: "https://newsaf.cgtn.com/news/2026-11-23/CAF-backs-Infantino-for-fourth-term-as-FIFA-Chief--1SjlyMK7lLy/p.html" },
+    { id: "n03", date: "2026-10-26", src: "CGTN·Sports", title: "Zou Jingyuan wins parallel bars gold as gymnastics worlds conclude", link: "https://news.cgtn.com/news/2026-10-26/Zou-Jingyuan-wins-parallel-bars-gold-as-gymnastics-worlds-conclude-1Ryd2B15SBG/p.html" },
+    { id: "n04", date: "2026-12-18", src: "CGTN·Culture", title: "Audrey Tautou on being ready when opportunity knocks", link: "https://news.cgtn.com/news/2026-12-18/Audrey-Tautou-on-being-ready-when-opportunity-knocks-1SYn04gdHMs/p.html" },
+    { id: "n05", date: "2026-12-11", src: "CGTN·Culture", title: "Which films topped critics'shared lists of 2026?", link: "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/p.html" },
+    { id: "n06", date: "2026-12-05", src: "CGTN·Culture", title: "The young entrepreneurs making waves in a historic Suzhou water town", link: "https://news.cgtn.com/news/2026-12-05/The-young-entrepreneurs-making-waves-in-a-historic-Suzhou-water-town-1SDfCBaG0aA/p.html" },
+    { id: "n07", date: "2026-12-17", src: "CGTN·Travel", title: "How to spend 24 hours in Hainan", link: "https://news.cgtn.com/news/2026-12-17/How-to-spend-24-hours-in-Hainan-1SWOZivxmQE/p.html" },
+    { id: "n08", date: "2026-12-07", src: "CGTN·Travel", title: "Around the world in one afternoon: Beijing World Park", link: "https://news.cgtn.com/news/2026-12-07/Around-the-world-in-one-afternoon-Beijing-World-Park-1SGcmGDKLu0/p.html" },
+    { id: "n09", date: "2026-11-23", src: "CGTN·Travel", title: "Golden Fields and Living Crafts - the Colors of Shannan", link: "https://news.cgtn.com/news/2026-11-23/Golden-Fields-and-Living-Crafts-the-Colors-of-Shannan-1SevhSlA9DW/p.html" },
+    { id: "n10", date: "2026-12-13", src: "CGTN·Business", title: "New tools for all trades: Inside China's new quality productive forces", link: "https://news.cgtn.com/news/2026-12-13/New-tools-for-all-trades-Inside-China-s-new-quality-productive-forces-1SQb4EymIqk/p.html" },
+    { id: "n11", date: "2026-12-11", src: "CGTN·Business", title: "How China is shaping its next stage of development", link: "https://news.cgtn.com/news/2026-12-11/How-China-is-shaping-its-next-stage-of-development-1SMSUwEXepi/p.html" },
+    { id: "n12", date: "2026-12-09", src: "CGTN·Business", title: "Secretary general of metropolis: Cities drive real change", link: "https://news.cgtn.com/news/2026-12-09/Secretary-general-of-metropolis-Cities-drive-real-change-1SJQgy0az9m/p.html" },
+    { id: "n13", date: "2026-12-18", src: "CGTN·China", title: "Preview: CGTN's The Next Big Deal in Yiwu", link: "https://news.cgtn.com/news/2026-12-18/Preview-CGTN-s-The-Next-Big-Deal-in-Yiwu-1SX8pEDLYl2/p.html" },
+    { id: "n14", date: "2026-12-15", src: "CGTN·China", title: "Senior CPC official stresses advancing new-type political party system", link: "https://news.cgtn.com/news/2026-12-15/Senior-CPC-official-stresses-advancing-new-type-political-party-system-1STSWKRzU0E/p.html" },
+    { id: "n15", date: "2026-12-16", src: "CGTN·China", title: "Chinese icebreakers unload supplies in Antarctica", link: "https://news.cgtn.com/news/2026-12-16/Chinese-icebreakers-unload-supplies-in-Antarctica-1SUSACI8BDW/p.html" }
   ],
   readings: [
     {
