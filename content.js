@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-21",
+  updated: "2026-12-22",
   news: [
-    { id: "n01", date: "2026-11-14", src: "CGTN·Sports", title: "Dakar 2026 closes as Africa's historic first Olympic event ends", link: "https://news.cgtn.com/news/2026-11-14/Dakar-2026-closes-as-Africa-s-historic-first-Olympic-event-ends-1S3SXhztBfy/p.html" },
-    { id: "n02", date: "2026-11-22", src: "CGTN·Sports", title: "Hong Kong Bulls and Jiangxi Daqian pull off CBA Club Cup upsets", link: "https://news.cgtn.com/news/2026-11-22/Hong-Kong-Bulls-and-Jiangxi-Daqian-pull-off-CBA-Club-Cup-upsets-1SgZuoeY4da/p.html" },
-    { id: "n03", date: "2026-10-29", src: "CGTN·Sports", title: "Hong Kexin claims gold for China at World Wrestling Championships", link: "https://news.cgtn.com/news/2026-10-29/Hong-Kexin-claims-gold-for-China-at-World-Wrestling-Championships-1RDbGrrMclG/p.html" },
-    { id: "n04", date: "2026-12-09", src: "CGTN·Culture", title: "Bold visions and Asian premieres showcase new possibilities at HIIFF", link: "https://news.cgtn.com/news/2026-12-09/Bold-visions-and-Asian-premieres-showcase-new-possibilities-at-HIIFF-1SJxveE5R5u/p.html" },
-    { id: "n05", date: "2026-12-11", src: "CGTN·Culture", title: "Which films topped critics'shared lists of 2026?", link: "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/p.html" },
-    { id: "n06", date: "2026-12-07", src: "CGTN·Culture", title: "HIIFF 2026: Locarno artistic director sees vitality in Chinese cinema", link: "https://news.cgtn.com/news/2026-12-07/HIIFF-2026-Locarno-artistic-director-sees-vitality-in-Chinese-cinema-1SFVpydfUeA/p.html" },
-    { id: "n07", date: "2026-12-15", src: "CGTN·Travel", title: "Above the clouds: Mornings on Jingmai Mountain", link: "https://news.cgtn.com/news/2026-12-15/Above-the-clouds-Mornings-on-Jingmai-Mountain-1STq2j4OqEo/p.html" },
-    { id: "n08", date: "2026-12-07", src: "CGTN·Travel", title: "Around the world in one afternoon: Beijing World Park", link: "https://news.cgtn.com/news/2026-12-07/Around-the-world-in-one-afternoon-Beijing-World-Park-1SGcmGDKLu0/p.html" },
-    { id: "n09", date: "2026-11-25", src: "CGTN·Travel", title: "How the Hani people shaped a living landscape through coexistence", link: "https://news.cgtn.com/news/2026-11-25/How-the-Hani-people-shaped-a-living-landscape-through-coexistence-1Smm5EadQRy/p.html" },
-    { id: "n10", date: "2026-12-11", src: "CGTN·Business", title: "What's next for China's economy in 2027?", link: "https://news.cgtn.com/news/2026-12-11/What-s-next-for-China-s-economy-in-2027--1SN79FGBwzK/p.html" },
-    { id: "n11", date: "2026-12-11", src: "CGTN·Business", title: "How China is shaping its next stage of development", link: "https://news.cgtn.com/news/2026-12-11/How-China-is-shaping-its-next-stage-of-development-1SMSUwEXepi/p.html" },
-    { id: "n12", date: "2026-12-11", src: "CGTN·Business", title: "China's economic priorities for 2027", link: "https://news.cgtn.com/news/2026-12-11/-China-s-economic-priorities-for-2027-1SMW1QhVn2w/p.html" },
-    { id: "n13", date: "2026-12-19", src: "CGTN·China", title: "China releases probe results on luxury MPV brake pedal fractures", link: "https://news.cgtn.com/news/2026-12-19/China-releases-probe-results-on-luxury-MPV-brake-pedal-fractures-1T0bwnn7dSw/p.html" },
-    { id: "n14", date: "2026-12-18", src: "CGTN·China", title: "CGTN's Within the Turning Tide: The Next Big Deal in Yiwu", link: "https://news.cgtn.com/news/2026-12-18/CGTN-s-Within-the-Turning-Tide-The-Next-Big-Deal-in-Yiwu-1SWwsKpTbfq/p.html" },
-    { id: "n15", date: "2026-12-17", src: "CGTN·China", title: "China adds 20 countries to Hainan visa-free list in six new measures", link: "https://news.cgtn.com/news/2026-12-17/China-adds-20-countries-to-Hainan-visa-free-list-in-six-new-measures-1SX6Gz4PekE/p.html" }
+    { id: "n01", date: "2026-12-07", src: "CGTN·Sports", title: "China wins fourth straight ITTF Mixed Team World Cup", link: "https://news.cgtn.com/news/2026-12-07/China-wins-fourth-straight-ITTF-Mixed-Team-World-Cup-1SFVcBJxB7i/p.html" },
+    { id: "n02", date: "2026-11-17", src: "CGTN·Sports", title: "Wirtz bags brace as Germany thrashes Netherlands 5-0 in Nations League", link: "https://news.cgtn.com/news/2026-11-17/Wirtz-bags-brace-as-Germany-thrashes-Netherlands-5-0-in-Nations-League-1S8PwntxC9i/p.html" },
+    { id: "n03", date: "2026-10-29", src: "CGTN·Sports", title: "South Africa bids to make Durban host city for 2036 or 2040 Olympics", link: "https://newsaf.cgtn.com/news/2026-10-29/South-Africa-bids-to-make-Durban-host-city-for-2036-or-2040-Olympics-1RDSAFFeeQM/p.html" },
+    { id: "n04", date: "2026-12-16", src: "CGTN·Culture", title: "Paperworld China offers a preview of 2027's stationery trends", link: "https://news.cgtn.com/news/2026-12-16/Paperworld-China-offers-a-preview-of-2027-s-stationery-trends-1SVeDPanYRO/p.html" },
+    { id: "n05", date: "2026-12-10", src: "CGTN·Culture", title: "A journey of mutual discovery", link: "https://news.cgtn.com/news/2026-12-10/A-journey-of-mutual-discovery-1SLhPkgOgaA/p.html" },
+    { id: "n06", date: "2026-12-07", src: "CGTN·Culture", title: "Giona A. Nazzaro on the diversity of China's new filmmakers", link: "https://news.cgtn.com/news/2026-12-07/Giona-A-Nazzaro-on-the-diversity-of-China-s-new-filmmakers-1SGf3HwlQ88/p.html" },
+    { id: "n07", date: "2026-12-14", src: "CGTN·Travel", title: "Harbin's giant snowmen return for another winter", link: "https://news.cgtn.com/news/2026-12-14/Harbin-s-giant-snowmen-return-for-another-winter-1SRREzxk2CQ/p.html" },
+    { id: "n08", date: "2026-12-08", src: "CGTN·Travel", title: "Forgetting the words while singing Huangmei Opera", link: "https://news.cgtn.com/news/2026-12-08/Forgetting-the-words-while-singing-Huangmei-Opera-1SI8CL6i772/p.html" },
+    { id: "n09", date: "2026-12-03", src: "CGTN·Travel", title: "Anhui offers adrenaline one minute, soothing relaxation the next", link: "https://news.cgtn.com/news/2026-12-03/Anhui-offers-adrenaline-one-minute-soothing-relaxation-the-next-1Szt0lAomY0/p.html" },
+    { id: "n10", date: "2026-12-15", src: "CGTN·Business", title: "Graphics | China's Jan.-Nov. economy: New drivers, resilient trade", link: "https://news.cgtn.com/news/2026-12-15/Graphics-China-s-Jan-Nov-economy-New-drivers-resilient-trade-1STfDTV3GYU/p.html" },
+    { id: "n11", date: "2026-12-17", src: "CGTN·Business", title: "China's new energy products are powering the global energy transition", link: "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html" },
+    { id: "n12", date: "2026-12-11", src: "CGTN·Business", title: "Coffee is the G20's test case", link: "https://news.cgtn.com/news/2026-12-11/Coffee-is-the-G20-s-test-case-1SN80lQjj3O/p.html" },
+    { id: "n13", date: "2026-12-21", src: "CGTN·China", title: "China, Central Asian countries vow deeper cooperation at FMs' meeting", link: "https://news.cgtn.com/news/2026-12-21/China-Central-Asian-countries-vow-deeper-cooperation-at-FMs-meeting-1T3UrVtRYeA/p.html" },
+    { id: "n14", date: "2026-12-21", src: "CGTN·China", title: "A promise to the people: How China evaluates governance performance", link: "https://news.cgtn.com/news/2026-12-21/A-promise-to-the-people-How-China-evaluates-governance-performance-1T3dcF1i24w/p.html" },
+    { id: "n15", date: "2026-12-19", src: "CGTN·China", title: "China renews anti-dumping duties on US, South Korea, EU rubber", link: "https://news.cgtn.com/news/2026-12-19/China-renews-anti-dumping-duties-on-US-South-Korea-EU-rubber-1T0i9V2ODoA/p.html" }
   ],
   readings: [
     {
