@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-24",
+  updated: "2026-12-25",
   news: [
-    { id: "n01", date: "2026-12-22", src: "CGTN·Sports", title: "Cyclists compete across China-Vietnam border", link: "https://news.cgtn.com/news/2026-12-22/Cyclists-compete-across-China-Vietnam-border-1T5lKrvSQlW/p.html" },
-    { id: "n02", date: "2026-12-17", src: "CGTN·Sports", title: "Beijing Ducks bag fourth CBA win in a row, Hu Jinqiu reaches milestone", link: "https://news.cgtn.com/news/2026-12-17/Beijing-Ducks-bag-fourth-CBA-win-in-a-row-Hu-Jinqiu-reaches-milestone-1SWvgkPtl1C/p.html" },
-    { id: "n03", date: "2026-11-18", src: "CGTN·Sports", title: "Six more nations secure places at 2027 Africa Cup of Nations", link: "https://newsaf.cgtn.com/news/2026-11-18/Six-more-nations-secure-places-at-2027-Africa-Cup-of-Nations-1SaGvFGY4PS/p.html" },
-    { id: "n04", date: "2026-12-14", src: "CGTN·Culture", title: "Harbin's giant snowmen return for another winter", link: "https://news.cgtn.com/news/2026-12-14/Harbin-s-giant-snowmen-return-for-another-winter-1SRREzxk2CQ/p.html" },
-    { id: "n05", date: "2026-12-19", src: "CGTN·Culture", title: "Harbin Ice-Snow World brings 'Frozen' to life", link: "https://news.cgtn.com/news/2026-12-19/Harbin-Ice-Snow-World-brings-Frozen-to-life-1T07MkB10vS/p.html" },
-    { id: "n06", date: "2026-12-10", src: "CGTN·Culture", title: "Director Bingham Bryant draws inspiration from Lu Xun's short stories", link: "https://news.cgtn.com/news/2026-12-10/Director-Bingham-Bryant-draws-inspiration-from-Lu-Xun-s-short-stories-1SLiVOx9oo8/p.html" },
-    { id: "n07", date: "2026-12-09", src: "CGTN·Travel", title: "Where’s Alex? Lost in a sea of cars", link: "https://news.cgtn.com/news/2026-12-09/Where-s-Alex-Lost-in-a-sea-of-cars-1SIgiXpeNB6/p.html" },
-    { id: "n08", date: "2026-12-18", src: "CGTN·Travel", title: "Hainan eases entry for international tourists", link: "https://news.cgtn.com/news/2026-12-18/Hainan-eases-entry-for-international-tourists-1SYz75y22as/p.html" },
-    { id: "n09", date: "2026-12-08", src: "CGTN·Travel", title: "Fish Lantern Parade: Touching the Fish for Good Luck", link: "https://news.cgtn.com/news/2026-12-08/Fish-Lantern-Parade-Touching-the-Fish-for-Good-Luck-1SI7K5e20IE/p.html" },
+    { id: "n01", date: "2026-12-18", src: "CGTN·Sports", title: "The sports moments of 2026 we can't forget", link: "https://news.cgtn.com/news/2026-12-18/The-sports-moments-of-2026-we-can-t-forget-1SYfy5kl5VC/p.html" },
+    { id: "n02", date: "2026-12-20", src: "CGTN·Sports", title: "Southern Tigers snap Royal Fighters' five-game winning streak in CBA", link: "https://news.cgtn.com/news/2026-12-20/Southern-Tigers-snap-Royal-Fighters-five-game-winning-streak-in-CBA-1T1t1skhvr2/p.html" },
+    { id: "n03", date: "2026-11-10", src: "CGTN·Sports", title: "China sweeps artistic gymnastics team golds at Dakar Youth Olympics", link: "https://news.cgtn.com/news/2026-11-10/China-sweeps-artistic-gymnastics-team-golds-at-Dakar-Youth-Olympics-1RX1pzd7w2c/p.html" },
+    { id: "n04", date: "2026-12-22", src: "CGTN·Culture", title: "Global IPs meet local creativity in Shanghai", link: "https://news.cgtn.com/news/2026-12-22/Global-IPs-meet-local-creativity-in-Shanghai-1T52q4gQt8Y/p.html" },
+    { id: "n05", date: "2026-12-22", src: "CGTN·Culture", title: "Spain's first Chinese film festival brings the big screen to Madrid", link: "https://news.cgtn.com/news/2026-12-22/Spain-s-first-Chinese-film-festival-brings-the-big-screen-to-Madrid-1T55ybMXwbe/p.html" },
+    { id: "n06", date: "2026-12-09", src: "CGTN·Culture", title: "One voice, two cultures", link: "https://news.cgtn.com/news/2026-12-09/One-voice-two-cultures-1SBP4Sos0rm/p.html" },
+    { id: "n07", date: "2026-12-21", src: "CGTN·Travel", title: "Achievements made by China's homegrown aircraft C919 in 2027", link: "https://news.cgtn.com/news/2026-12-21/Achievements-made-by-China-s-homegrown-aircraft-C919-in-2027-1T3inOdKvrq/p.html" },
+    { id: "n08", date: "2026-12-23", src: "CGTN·Travel", title: "Indo-Pacific Humpback Dolphins: Xiamen's Iconic Marine Residents", link: "https://news.cgtn.com/news/2026-12-23/Indo-Pacific-Humpback-Dolphins-Xiamen-s-Iconic-Marine-Residents-1T6HYM1lHmo/p.html" },
+    { id: "n09", date: "2026-12-03", src: "CGTN·Travel", title: "In Chengkan, a 600-year-old fish lantern parade lives on", link: "https://news.cgtn.com/news/2026-12-03/In-Chengkan-a-600-year-old-fish-lantern-parade-lives-on-1SzdLgmrjgc/p.html" },
     { id: "n10", date: "2026-12-15", src: "CGTN·Business", title: "Graphics | China's Jan.-Nov. economy: New drivers, resilient trade", link: "https://news.cgtn.com/news/2026-12-15/Graphics-China-s-Jan-Nov-economy-New-drivers-resilient-trade-1STfDTV3GYU/p.html" },
     { id: "n11", date: "2026-12-17", src: "CGTN·Business", title: "China's new energy products are powering the global energy transition", link: "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html" },
     { id: "n12", date: "2026-12-11", src: "CGTN·Business", title: "Coffee is the G20's test case", link: "https://news.cgtn.com/news/2026-12-11/Coffee-is-the-G20-s-test-case-1SN80lQjj3O/p.html" },
-    { id: "n13", date: "2026-12-22", src: "CGTN·China", title: "Chinese FM calls on EU to view China objectively, rationally", link: "https://news.cgtn.com/news/2026-12-22/Chinese-FM-holds-phone-talks-with-EU-foreign-policy-chief-1T5A2RbZC48/p.html" },
-    { id: "n14", date: "2026-12-23", src: "CGTN·China", title: "Why thousands of fans are going wild for China’s amateur football", link: "https://newsus.cgtn.com/news/2026-12-23/Why-thousands-of-fans-are-going-wild-for-China-s-amateur-football-1T4pbugjNeM/p.html" },
-    { id: "n15", date: "2026-12-19", src: "CGTN·China", title: "China's top legislator pays official goodwill visit to Indonesia", link: "https://news.cgtn.com/news/2026-12-19/China-s-top-legislator-pays-official-goodwill-visit-to-Indonesia-1SZCsuPhCLu/p.html" }
+    { id: "n13", date: "2026-12-23", src: "CGTN·China", title: "Authority: Breakthroughs made in China’s transport sector in 2026", link: "https://news.cgtn.com/news/2026-12-23/Authority-Breakthroughs-made-in-China-s-transport-sector-in-2026-1T6VY0rRroY/p.html" },
+    { id: "n14", date: "2026-12-23", src: "CGTN·China", title: "Mainland: Macao's success illuminates path on the Taiwan question", link: "https://news.cgtn.com/news/2026-12-23/Mainland-Macao-s-success-illuminates-path-on-the-Taiwan-question--1T6LCdv0Kdi/p.html" },
+    { id: "n15", date: "2026-12-21", src: "CGTN·China", title: "Li Junru: Our goal is shared prosperity – for everyone", link: "https://news.cgtn.com/news/2026-12-21/Li-Junru-Our-goal-is-shared-prosperity-for-everyone-1T2i1l5PqGk/p.html" }
   ],
   readings: [
     {
