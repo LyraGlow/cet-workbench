@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-25",
+  updated: "2026-12-26",
   news: [
-    { id: "n01", date: "2026-12-18", src: "CGTN·Sports", title: "The sports moments of 2026 we can't forget", link: "https://news.cgtn.com/news/2026-12-18/The-sports-moments-of-2026-we-can-t-forget-1SYfy5kl5VC/p.html" },
-    { id: "n02", date: "2026-12-20", src: "CGTN·Sports", title: "Southern Tigers snap Royal Fighters' five-game winning streak in CBA", link: "https://news.cgtn.com/news/2026-12-20/Southern-Tigers-snap-Royal-Fighters-five-game-winning-streak-in-CBA-1T1t1skhvr2/p.html" },
-    { id: "n03", date: "2026-11-10", src: "CGTN·Sports", title: "China sweeps artistic gymnastics team golds at Dakar Youth Olympics", link: "https://news.cgtn.com/news/2026-11-10/China-sweeps-artistic-gymnastics-team-golds-at-Dakar-Youth-Olympics-1RX1pzd7w2c/p.html" },
-    { id: "n04", date: "2026-12-22", src: "CGTN·Culture", title: "Global IPs meet local creativity in Shanghai", link: "https://news.cgtn.com/news/2026-12-22/Global-IPs-meet-local-creativity-in-Shanghai-1T52q4gQt8Y/p.html" },
-    { id: "n05", date: "2026-12-22", src: "CGTN·Culture", title: "Spain's first Chinese film festival brings the big screen to Madrid", link: "https://news.cgtn.com/news/2026-12-22/Spain-s-first-Chinese-film-festival-brings-the-big-screen-to-Madrid-1T55ybMXwbe/p.html" },
-    { id: "n06", date: "2026-12-09", src: "CGTN·Culture", title: "One voice, two cultures", link: "https://news.cgtn.com/news/2026-12-09/One-voice-two-cultures-1SBP4Sos0rm/p.html" },
-    { id: "n07", date: "2026-12-21", src: "CGTN·Travel", title: "Achievements made by China's homegrown aircraft C919 in 2027", link: "https://news.cgtn.com/news/2026-12-21/Achievements-made-by-China-s-homegrown-aircraft-C919-in-2027-1T3inOdKvrq/p.html" },
-    { id: "n08", date: "2026-12-23", src: "CGTN·Travel", title: "Indo-Pacific Humpback Dolphins: Xiamen's Iconic Marine Residents", link: "https://news.cgtn.com/news/2026-12-23/Indo-Pacific-Humpback-Dolphins-Xiamen-s-Iconic-Marine-Residents-1T6HYM1lHmo/p.html" },
-    { id: "n09", date: "2026-12-03", src: "CGTN·Travel", title: "In Chengkan, a 600-year-old fish lantern parade lives on", link: "https://news.cgtn.com/news/2026-12-03/In-Chengkan-a-600-year-old-fish-lantern-parade-lives-on-1SzdLgmrjgc/p.html" },
+    { id: "n01", date: "2026-12-15", src: "CGTN·Sports", title: "Riller's buzzer-beater gives Royal Fighters CBA win over Loong Lions", link: "https://news.cgtn.com/news/2026-12-15/Riller-s-buzzer-beater-gives-Royal-Fighters-CBA-win-over-Loong-Lions-1ST8ytJ1HAQ/p.html" },
+    { id: "n02", date: "2026-12-17", src: "CGTN·Sports", title: "Beijing Ducks bag fourth CBA win in a row, Hu Jinqiu reaches milestone", link: "https://news.cgtn.com/news/2026-12-17/Beijing-Ducks-bag-fourth-CBA-win-in-a-row-Hu-Jinqiu-reaches-milestone-1SWvgkPtl1C/p.html" },
+    { id: "n03", date: "2026-11-18", src: "CGTN·Sports", title: "Six more nations secure places at 2027 Africa Cup of Nations", link: "https://newsaf.cgtn.com/news/2026-11-18/Six-more-nations-secure-places-at-2027-Africa-Cup-of-Nations-1SaGvFGY4PS/p.html" },
+    { id: "n04", date: "2026-12-20", src: "CGTN·Culture", title: "China's C919 launches first scheduled Shanghai-Macao service", link: "https://news.cgtn.com/news/2026-12-20/China-s-C919-launches-first-scheduled-Shanghai-Macao-service-1T1S8eKPGJG/p.html" },
+    { id: "n05", date: "2026-12-21", src: "CGTN·Culture", title: "Martin Jacques: China's feedback system is remarkably advanced", link: "https://news.cgtn.com/news/2026-12-21/Martin-Jacques-China-s-feedback-system-is-remarkably-advanced-1T2cl8sfhSw/p.html" },
+    { id: "n06", date: "2026-12-11", src: "CGTN·Culture", title: "A classic Kunqu reimagined for the modern stage", link: "https://news.cgtn.com/news/2026-12-11/A-classic-Kunqu-reimagined-for-the-modern-stage-1SMEw2DzYly/p.html" },
+    { id: "n07", date: "2026-12-15", src: "CGTN·Travel", title: "Welcome to 1988: When the whole street becomes a dance floor", link: "https://news.cgtn.com/news/2026-12-15/Welcome-to-1988-When-the-whole-street-becomes-a-dance-floor-1SRWKweUmu4/p.html" },
+    { id: "n08", date: "2026-12-16", src: "CGTN·Travel", title: "China's homegrown C919 to begin regular flights between Shanghai-Macao", link: "https://news.cgtn.com/news/2026-12-16/China-s-homegrown-C919-to-begin-regular-flights-between-Shanghai-Macao-1SVdi3SwWS4/p.html" },
+    { id: "n09", date: "2026-12-08", src: "CGTN·Travel", title: "Watching the fish lantern dance vs. actually trying it", link: "https://news.cgtn.com/news/2026-12-08/Watching-the-fish-lantern-dance-vs-actually-trying-it--1SI7uqnlzZC/p.html" },
     { id: "n10", date: "2026-12-15", src: "CGTN·Business", title: "Graphics | China's Jan.-Nov. economy: New drivers, resilient trade", link: "https://news.cgtn.com/news/2026-12-15/Graphics-China-s-Jan-Nov-economy-New-drivers-resilient-trade-1STfDTV3GYU/p.html" },
     { id: "n11", date: "2026-12-17", src: "CGTN·Business", title: "China's new energy products are powering the global energy transition", link: "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html" },
     { id: "n12", date: "2026-12-11", src: "CGTN·Business", title: "Coffee is the G20's test case", link: "https://news.cgtn.com/news/2026-12-11/Coffee-is-the-G20-s-test-case-1SN80lQjj3O/p.html" },
-    { id: "n13", date: "2026-12-23", src: "CGTN·China", title: "Authority: Breakthroughs made in China’s transport sector in 2026", link: "https://news.cgtn.com/news/2026-12-23/Authority-Breakthroughs-made-in-China-s-transport-sector-in-2026-1T6VY0rRroY/p.html" },
-    { id: "n14", date: "2026-12-23", src: "CGTN·China", title: "Mainland: Macao's success illuminates path on the Taiwan question", link: "https://news.cgtn.com/news/2026-12-23/Mainland-Macao-s-success-illuminates-path-on-the-Taiwan-question--1T6LCdv0Kdi/p.html" },
-    { id: "n15", date: "2026-12-21", src: "CGTN·China", title: "Li Junru: Our goal is shared prosperity – for everyone", link: "https://news.cgtn.com/news/2026-12-21/Li-Junru-Our-goal-is-shared-prosperity-for-everyone-1T2i1l5PqGk/p.html" }
+    { id: "n13", date: "2026-12-24", src: "CGTN·China", title: "Can US restriction on chips decide the AI race?", link: "https://news.cgtn.com/news/2026-12-24/Can-US-restriction-on-chips-decide-the-AI-race--1T8IO6mIh56/p.html" },
+    { id: "n14", date: "2026-12-24", src: "CGTN·China", title: "CGTN Poll Review 2026: Why the world needs China more than ever", link: "https://news.cgtn.com/news/2026-12-24/CGTN-Poll-Review-2026-Why-the-world-needs-China-more-than-ever-1T8wC7sPJ6g/p.html" },
+    { id: "n15", date: "2026-12-22", src: "CGTN·China", title: "Shannan: A living sanctuary of wildlife in Xizang", link: "https://news.cgtn.com/news/2026-12-22/Shannan-A-living-sanctuary-of-wildlife-in-Xizang-1T3BsDFeIeI/p.html" }
   ],
   readings: [
     {
