@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-28",
+  updated: "2026-12-29",
   news: [
-    { id: "n01", date: "2026-12-11", src: "CGTN·Sports", title: "Chen makes semifinals, Wang keeps hopes alive at BWF World Tour Finals", link: "https://news.cgtn.com/news/2026-12-11/Chen-makes-semifinals-Wang-keeps-hopes-alive-at-BWF-World-Tour-Finals-1SMx7aiOIoM/p.html" },
-    { id: "n02", date: "2026-12-19", src: "CGTN·Sports", title: "Zhai Xiaochuan becomes all-time leading scorer for Beijing Ducks", link: "https://news.cgtn.com/news/2026-12-19/Zhai-Xiaochuan-becomes-all-time-leading-scorer-for-Beijing-Ducks-1SZPEfSYC5i/p.html" },
-    { id: "n03", date: "2026-11-13", src: "CGTN·Sports", title: "Kane breaks England appearances record, scores winner against Croatia", link: "https://news.cgtn.com/news/2026-11-13/Kane-breaks-England-appearances-record-scores-winner-against-Croatia-1S21BAdIX5K/p.html" },
-    { id: "n04", date: "2026-12-18", src: "CGTN·Culture", title: "Harbin Ice-Snow World is back, bigger than ever", link: "https://news.cgtn.com/news/2026-12-18/Harbin-Ice-Snow-World-is-back-bigger-than-ever-1SYwYzzLeUw/p.html" },
-    { id: "n05", date: "2026-12-22", src: "CGTN·Culture", title: "What does China eat on the winter solstice?", link: "https://news.cgtn.com/news/2026-12-22/What-does-China-eat-on-the-winter-solstice--1T5fe6q2dtS/p.html" },
-    { id: "n06", date: "2026-12-10", src: "CGTN·Culture", title: "AI tools in the new workplace: Friend or foe?", link: "https://news.cgtn.com/news/2026-12-10/AI-tools-in-the-new-workplace-Friend-or-foe--1SLgrpC2tYk/p.html" },
-    { id: "n07", date: "2026-12-15", src: "CGTN·Travel", title: "Welcome to 1988: When the whole street becomes a dance floor", link: "https://news.cgtn.com/news/2026-12-15/Welcome-to-1988-When-the-whole-street-becomes-a-dance-floor-1SRWKweUmu4/p.html" },
-    { id: "n08", date: "2026-12-20", src: "CGTN·Travel", title: "Tasting the harvest: Corn wine on Jingmai Mountain", link: "https://news.cgtn.com/news/2026-12-20/Tasting-the-harvest-Corn-wine-on-Jingmai-Mountain-1T1YZ8RppQY/p.html" },
-    { id: "n09", date: "2026-12-08", src: "CGTN·Travel", title: "Hanging off a waterfall: A rappelling challenge in Ningguo, Anhui", link: "https://news.cgtn.com/news/2026-12-08/Hanging-off-a-waterfall-A-rappelling-challenge-in-Ningguo-Anhui-1SI2EBf3pL2/p.html" },
-    { id: "n10", date: "2026-12-15", src: "CGTN·Business", title: "Graphics | China's Jan.-Nov. economy: New drivers, resilient trade", link: "https://news.cgtn.com/news/2026-12-15/Graphics-China-s-Jan-Nov-economy-New-drivers-resilient-trade-1STfDTV3GYU/p.html" },
-    { id: "n11", date: "2026-12-17", src: "CGTN·Business", title: "China's new energy products are powering the global energy transition", link: "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html" },
-    { id: "n12", date: "2026-12-11", src: "CGTN·Business", title: "Coffee is the G20's test case", link: "https://news.cgtn.com/news/2026-12-11/Coffee-is-the-G20-s-test-case-1SN80lQjj3O/p.html" },
-    { id: "n13", date: "2026-12-24", src: "CGTN·China", title: "Top legislature to advance fair-competition, state-assets rules", link: "https://news.cgtn.com/news/2026-12-24/Top-legislature-to-advance-fair-competition-state-assets-rules-1T8LHCaerRe/p.html" },
-    { id: "n14", date: "2026-12-25", src: "CGTN·China", title: "Sister partnership launches between China, US schools", link: "https://newsus.cgtn.com/news/2026-12-25/Sister-partnership-launches-between-China-US-schools-1T99QwryIG4/p.html" },
-    { id: "n15", date: "2026-12-23", src: "CGTN·China", title: "Brazil apologizes for persecuting 9 Chinese under military regime", link: "https://news.cgtn.com/news/2026-12-23/Brazil-apologizes-for-persecuting-9-Chinese-under-military-regime-1T6mXky7iY8/p.html" }
+    { id: "n01", date: "2026-12-04", src: "CGTN·Sports", title: "One skip at a time: South African 'rope runner' takes on Shanghai", link: "https://news.cgtn.com/news/2026-12-04/One-skip-at-a-time-South-African-rope-runner-takes-on-Shanghai-1SzElZ48qC4/p.html" },
+    { id: "n02", date: "2026-12-10", src: "CGTN·Sports", title: "Christian Eriksen retires from football at 34", link: "https://news.cgtn.com/news/2026-12-10/Christian-Eriksen-retires-from-football-at-34-1SKTrbav92o/p.html" },
+    { id: "n03", date: "2026-11-01", src: "CGTN·Sports", title: "Dakar 2026 Youth Olympics opens in historic first for Africa", link: "https://news.cgtn.com/news/2026-11-01/Dakar-2026-Youth-Olympics-opens-in-historic-first-for-Africa-1RI7RVnWsDu/p.html" },
+    { id: "n04", date: "2026-12-17", src: "CGTN·Culture", title: "CMG unveils mascots for 2027 Spring Festival Gala", link: "https://news.cgtn.com/news/2026-12-17/Sheep-thrills-China-unveils-adorable-2027-New-Year-mascots-1SX9AUTLo4M/p.html" },
+    { id: "n05", date: "2026-12-21", src: "CGTN·Culture", title: "France's royal porcelain treasures arrive in Shanghai", link: "https://news.cgtn.com/news/2026-12-21/France-s-royal-porcelain-treasures-arrive-in-Shanghai-1T3CW9S7FBu/p.html" },
+    { id: "n06", date: "2026-12-09", src: "CGTN·Culture", title: "The Queen's Sword recreates ancient sacrificial rites", link: "https://news.cgtn.com/news/2026-12-09/The-Queen-s-Sword-recreates-ancient-sacrificial-rites-1SJT3b3ugHS/p.html" },
+    { id: "n07", date: "2026-12-11", src: "CGTN·Travel", title: "Four unique villages in China make the UN's best tourism village list", link: "https://news.cgtn.com/news/2026-12-11/Four-unique-villages-in-China-make-the-UN-s-best-tourism-village-list-1SMLfEjfXm8/p.html" },
+    { id: "n08", date: "2026-12-15", src: "CGTN·Travel", title: "Blang bags: A different kind of “designer” bag", link: "https://news.cgtn.com/news/2026-12-15/Blang-bags-A-different-kind-of-designer-bag-1STyhMGYFyw/p.html" },
+    { id: "n09", date: "2026-12-02", src: "CGTN·Travel", title: "Five years on, the China-Laos Railway is changing lives", link: "https://news.cgtn.com/news/2026-12-02/Five-years-on-the-China-Laos-Railway-is-changing-lives-1SyfNhh5wtO/p.html" },
+    { id: "n10", date: "2026-12-28", src: "CGTN·Business", title: "Beyond the box office: Spillovers in China's 2026 economy", link: "https://news.cgtn.com/news/2026-12-28/Beyond-the-box-office-Spillovers-in-China-s-2026-economy-1TeLOfmVbWg/p.html" },
+    { id: "n11", date: "2026-12-25", src: "CGTN·Business", title: "Global investors remain bullish on Chinese assets", link: "https://news.cgtn.com/news/2026-12-25/Global-investors-remain-bullish-on-Chinese-assets-1Ta0YR7SPW8/p.html" },
+    { id: "n12", date: "2026-12-18", src: "CGTN·Business", title: "Here's your weekly business roundup", link: "https://news.cgtn.com/news/2026-12-18/Here-s-your-weekly-business-roundup-1SYIzXrVXQQ/p.html" },
+    { id: "n13", date: "2026-12-28", src: "CGTN·China", title: "Guilin Declaration of 5th Lancang-Mekong Cooperation Leader's Meeting", link: "https://news.cgtn.com/news/2026-12-28/Guilin-Declaration-of-5th-Lancang-Mekong-Cooperation-Leader-s-Meeting-1Tf72kKyRVe/p.html" },
+    { id: "n14", date: "2026-12-28", src: "CGTN·China", title: "Snow reveals giant tree-like patterns in Xinjiang's Gobi Desert", link: "https://news.cgtn.com/news/2026-12-28/Snow-reveals-giant-tree-like-patterns-in-Xinjiang-s-Gobi-Desert-1Tf8Mcdb0NG/p.html" },
+    { id: "n15", date: "2026-12-26", src: "CGTN·China", title: "China Southern Airlines receives its 14th C919 aircraft", link: "https://news.cgtn.com/news/2026-12-26/China-Southern-Airlines-receives-its-14th-C919-aircraft-1TbWgK5lQas/p.html" }
   ],
   readings: [
     {
