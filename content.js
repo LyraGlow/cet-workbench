@@ -1,17 +1,17 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-29",
+  updated: "2026-12-30",
   news: [
-    { id: "n01", date: "2026-12-04", src: "CGTN·Sports", title: "One skip at a time: South African 'rope runner' takes on Shanghai", link: "https://news.cgtn.com/news/2026-12-04/One-skip-at-a-time-South-African-rope-runner-takes-on-Shanghai-1SzElZ48qC4/p.html" },
-    { id: "n02", date: "2026-12-10", src: "CGTN·Sports", title: "Christian Eriksen retires from football at 34", link: "https://news.cgtn.com/news/2026-12-10/Christian-Eriksen-retires-from-football-at-34-1SKTrbav92o/p.html" },
-    { id: "n03", date: "2026-11-01", src: "CGTN·Sports", title: "Dakar 2026 Youth Olympics opens in historic first for Africa", link: "https://news.cgtn.com/news/2026-11-01/Dakar-2026-Youth-Olympics-opens-in-historic-first-for-Africa-1RI7RVnWsDu/p.html" },
-    { id: "n04", date: "2026-12-17", src: "CGTN·Culture", title: "CMG unveils mascots for 2027 Spring Festival Gala", link: "https://news.cgtn.com/news/2026-12-17/Sheep-thrills-China-unveils-adorable-2027-New-Year-mascots-1SX9AUTLo4M/p.html" },
-    { id: "n05", date: "2026-12-21", src: "CGTN·Culture", title: "France's royal porcelain treasures arrive in Shanghai", link: "https://news.cgtn.com/news/2026-12-21/France-s-royal-porcelain-treasures-arrive-in-Shanghai-1T3CW9S7FBu/p.html" },
-    { id: "n06", date: "2026-12-09", src: "CGTN·Culture", title: "The Queen's Sword recreates ancient sacrificial rites", link: "https://news.cgtn.com/news/2026-12-09/The-Queen-s-Sword-recreates-ancient-sacrificial-rites-1SJT3b3ugHS/p.html" },
-    { id: "n07", date: "2026-12-11", src: "CGTN·Travel", title: "Four unique villages in China make the UN's best tourism village list", link: "https://news.cgtn.com/news/2026-12-11/Four-unique-villages-in-China-make-the-UN-s-best-tourism-village-list-1SMLfEjfXm8/p.html" },
-    { id: "n08", date: "2026-12-15", src: "CGTN·Travel", title: "Blang bags: A different kind of “designer” bag", link: "https://news.cgtn.com/news/2026-12-15/Blang-bags-A-different-kind-of-designer-bag-1STyhMGYFyw/p.html" },
-    { id: "n09", date: "2026-12-02", src: "CGTN·Travel", title: "Five years on, the China-Laos Railway is changing lives", link: "https://news.cgtn.com/news/2026-12-02/Five-years-on-the-China-Laos-Railway-is-changing-lives-1SyfNhh5wtO/p.html" },
+    { id: "n01", date: "2026-12-09", src: "CGTN·Sports", title: "China drawn with Iran, Tajikistan, Malaysia at 2027 AFC U20 Asian Cup", link: "https://news.cgtn.com/news/2026-12-09/China-drawn-with-Iran-Tajikistan-Malaysia-at-2027-AFC-U20-Asian-Cup-1SJao4n2pgs/p.html" },
+    { id: "n02", date: "2026-12-07", src: "CGTN·Sports", title: "China wins fourth straight ITTF Mixed Team World Cup", link: "https://news.cgtn.com/news/2026-12-07/China-wins-fourth-straight-ITTF-Mixed-Team-World-Cup-1SFVcBJxB7i/p.html" },
+    { id: "n03", date: "2026-11-04", src: "CGTN·Sports", title: "Kenya make rugby history with golden-point victory over Australia", link: "https://newsaf.cgtn.com/news/2026-11-04/Kenya-make-rugby-history-with-golden-point-victory-over-Australia-1RNxwNSJdio/p.html" },
+    { id: "n04", date: "2026-12-19", src: "CGTN·Culture", title: "Former US Mayor on importance of US-China people-to-people relations", link: "https://newsus.cgtn.com/news/2026-12-19/Former-US-Mayor-on-importance-of-US-China-people-to-people-relations--1SZzjXQnEgo/p.html" },
+    { id: "n05", date: "2026-12-18", src: "CGTN·Culture", title: "Harbin Ice-Snow World is back, bigger than ever", link: "https://news.cgtn.com/news/2026-12-18/Harbin-Ice-Snow-World-is-back-bigger-than-ever-1SYwYzzLeUw/p.html" },
+    { id: "n06", date: "2026-12-10", src: "CGTN·Culture", title: "Filmmaker Bingham Bryant on 'Mirage' and Chinese cinema", link: "https://news.cgtn.com/news/2026-12-10/Filmmaker-Bingham-Bryant-on-Mirage-and-Chinese-cinema-1SL3A5qFoL6/p.html" },
+    { id: "n07", date: "2026-12-16", src: "CGTN·Travel", title: "China's homegrown C919 to begin regular flights between Shanghai-Macao", link: "https://news.cgtn.com/news/2026-12-16/China-s-homegrown-C919-to-begin-regular-flights-between-Shanghai-Macao-1SVdi3SwWS4/p.html" },
+    { id: "n08", date: "2026-12-15", src: "CGTN·Travel", title: "Can you grow coral from a broken branch?", link: "https://news.cgtn.com/news/2026-12-15/Can-you-grow-coral-from-a-broken-branch--1SRUQC6kpQ4/p.html" },
+    { id: "n09", date: "2026-12-08", src: "CGTN·Travel", title: "Morning Flavors: Exploring Hefei's Bustling Siwan Market", link: "https://news.cgtn.com/news/2026-12-08/Morning-Flavors-Exploring-Hefei-s-Bustling-Siwan-Market-1SHBWrCLrlS/p.html" },
     { id: "n10", date: "2026-12-28", src: "CGTN·Business", title: "Beyond the box office: Spillovers in China's 2026 economy", link: "https://news.cgtn.com/news/2026-12-28/Beyond-the-box-office-Spillovers-in-China-s-2026-economy-1TeLOfmVbWg/p.html" },
     { id: "n11", date: "2026-12-25", src: "CGTN·Business", title: "Global investors remain bullish on Chinese assets", link: "https://news.cgtn.com/news/2026-12-25/Global-investors-remain-bullish-on-Chinese-assets-1Ta0YR7SPW8/p.html" },
     { id: "n12", date: "2026-12-18", src: "CGTN·Business", title: "Here's your weekly business roundup", link: "https://news.cgtn.com/news/2026-12-18/Here-s-your-weekly-business-roundup-1SYIzXrVXQQ/p.html" },
