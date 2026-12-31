@@ -1,23 +1,23 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  updated: "2026-12-30",
+  updated: "2026-12-31",
   news: [
-    { id: "n01", date: "2026-12-09", src: "CGTN·Sports", title: "China drawn with Iran, Tajikistan, Malaysia at 2027 AFC U20 Asian Cup", link: "https://news.cgtn.com/news/2026-12-09/China-drawn-with-Iran-Tajikistan-Malaysia-at-2027-AFC-U20-Asian-Cup-1SJao4n2pgs/p.html" },
-    { id: "n02", date: "2026-12-07", src: "CGTN·Sports", title: "China wins fourth straight ITTF Mixed Team World Cup", link: "https://news.cgtn.com/news/2026-12-07/China-wins-fourth-straight-ITTF-Mixed-Team-World-Cup-1SFVcBJxB7i/p.html" },
-    { id: "n03", date: "2026-11-04", src: "CGTN·Sports", title: "Kenya make rugby history with golden-point victory over Australia", link: "https://newsaf.cgtn.com/news/2026-11-04/Kenya-make-rugby-history-with-golden-point-victory-over-Australia-1RNxwNSJdio/p.html" },
-    { id: "n04", date: "2026-12-19", src: "CGTN·Culture", title: "Former US Mayor on importance of US-China people-to-people relations", link: "https://newsus.cgtn.com/news/2026-12-19/Former-US-Mayor-on-importance-of-US-China-people-to-people-relations--1SZzjXQnEgo/p.html" },
-    { id: "n05", date: "2026-12-18", src: "CGTN·Culture", title: "Harbin Ice-Snow World is back, bigger than ever", link: "https://news.cgtn.com/news/2026-12-18/Harbin-Ice-Snow-World-is-back-bigger-than-ever-1SYwYzzLeUw/p.html" },
-    { id: "n06", date: "2026-12-10", src: "CGTN·Culture", title: "Filmmaker Bingham Bryant on 'Mirage' and Chinese cinema", link: "https://news.cgtn.com/news/2026-12-10/Filmmaker-Bingham-Bryant-on-Mirage-and-Chinese-cinema-1SL3A5qFoL6/p.html" },
-    { id: "n07", date: "2026-12-16", src: "CGTN·Travel", title: "China's homegrown C919 to begin regular flights between Shanghai-Macao", link: "https://news.cgtn.com/news/2026-12-16/China-s-homegrown-C919-to-begin-regular-flights-between-Shanghai-Macao-1SVdi3SwWS4/p.html" },
-    { id: "n08", date: "2026-12-15", src: "CGTN·Travel", title: "Can you grow coral from a broken branch?", link: "https://news.cgtn.com/news/2026-12-15/Can-you-grow-coral-from-a-broken-branch--1SRUQC6kpQ4/p.html" },
-    { id: "n09", date: "2026-12-08", src: "CGTN·Travel", title: "Morning Flavors: Exploring Hefei's Bustling Siwan Market", link: "https://news.cgtn.com/news/2026-12-08/Morning-Flavors-Exploring-Hefei-s-Bustling-Siwan-Market-1SHBWrCLrlS/p.html" },
+    { id: "n01", date: "2026-12-04", src: "CGTN·Sports", title: "One skip at a time: South African 'rope runner' takes on Shanghai", link: "https://news.cgtn.com/news/2026-12-04/One-skip-at-a-time-South-African-rope-runner-takes-on-Shanghai-1SzElZ48qC4/p.html" },
+    { id: "n02", date: "2026-12-04", src: "CGTN·Sports", title: "China takes two golds on day 3 at short-course swimming worlds", link: "https://news.cgtn.com/news/2026-12-04/China-takes-two-golds-on-day-3-at-short-course-swimming-worlds-1SB5ALDp7DG/p.html" },
+    { id: "n03", date: "2026-11-08", src: "CGTN·Sports", title: "China retains women's trampoline team world title in Nanjing", link: "https://news.cgtn.com/news/2026-11-08/China-retains-women-s-trampoline-team-world-title-in-Nanjing-1RTHJuAjm48/p.html" },
+    { id: "n04", date: "2026-12-22", src: "CGTN·Culture", title: "Global IPs meet local creativity in Shanghai", link: "https://news.cgtn.com/news/2026-12-22/Global-IPs-meet-local-creativity-in-Shanghai-1T52q4gQt8Y/p.html" },
+    { id: "n05", date: "2026-12-22", src: "CGTN·Culture", title: "Spain's first Chinese film festival brings the big screen to Madrid", link: "https://news.cgtn.com/news/2026-12-22/Spain-s-first-Chinese-film-festival-brings-the-big-screen-to-Madrid-1T55ybMXwbe/p.html" },
+    { id: "n06", date: "2026-12-12", src: "CGTN·Culture", title: "China Popcast: Returnee grads, AI automation and China's new workplace", link: "https://news.cgtn.com/news/2026-12-12/China-Popcast-Returnee-grads-AI-automation-and-China-s-new-workplace-1SOkmh3FTS8/p.html" },
+    { id: "n07", date: "2026-12-09", src: "CGTN·Travel", title: "Chengkan's poetic architecture", link: "https://news.cgtn.com/news/2026-12-09/Chengkan-s-poetic-architecture-1SK3PDw1CBq/p.html" },
+    { id: "n08", date: "2026-12-11", src: "CGTN·Travel", title: "Four unique villages in China make the UN's best tourism village list", link: "https://news.cgtn.com/news/2026-12-11/Four-unique-villages-in-China-make-the-UN-s-best-tourism-village-list-1SMLfEjfXm8/p.html" },
+    { id: "n09", date: "2026-12-05", src: "CGTN·Travel", title: "Breathtaking sea of clouds engulfs Taihang Mountain road", link: "https://news.cgtn.com/news/2026-12-05/Breathtaking-sea-of-clouds-engulfs-Taihang-Mountain-road-1SBzwA0OMNO/p.html" },
     { id: "n10", date: "2026-12-28", src: "CGTN·Business", title: "Beyond the box office: Spillovers in China's 2026 economy", link: "https://news.cgtn.com/news/2026-12-28/Beyond-the-box-office-Spillovers-in-China-s-2026-economy-1TeLOfmVbWg/p.html" },
     { id: "n11", date: "2026-12-25", src: "CGTN·Business", title: "Global investors remain bullish on Chinese assets", link: "https://news.cgtn.com/news/2026-12-25/Global-investors-remain-bullish-on-Chinese-assets-1Ta0YR7SPW8/p.html" },
     { id: "n12", date: "2026-12-18", src: "CGTN·Business", title: "Here's your weekly business roundup", link: "https://news.cgtn.com/news/2026-12-18/Here-s-your-weekly-business-roundup-1SYIzXrVXQQ/p.html" },
-    { id: "n13", date: "2026-12-28", src: "CGTN·China", title: "Guilin Declaration of 5th Lancang-Mekong Cooperation Leader's Meeting", link: "https://news.cgtn.com/news/2026-12-28/Guilin-Declaration-of-5th-Lancang-Mekong-Cooperation-Leader-s-Meeting-1Tf72kKyRVe/p.html" },
-    { id: "n14", date: "2026-12-28", src: "CGTN·China", title: "Snow reveals giant tree-like patterns in Xinjiang's Gobi Desert", link: "https://news.cgtn.com/news/2026-12-28/Snow-reveals-giant-tree-like-patterns-in-Xinjiang-s-Gobi-Desert-1Tf8Mcdb0NG/p.html" },
-    { id: "n15", date: "2026-12-26", src: "CGTN·China", title: "China Southern Airlines receives its 14th C919 aircraft", link: "https://news.cgtn.com/news/2026-12-26/China-Southern-Airlines-receives-its-14th-C919-aircraft-1TbWgK5lQas/p.html" }
+    { id: "n13", date: "2026-12-29", src: "CGTN·China", title: "CMG unveils 4 sub-venues for 2027 Spring Festival Gala", link: "https://news.cgtn.com/news/2026-12-29/CMG-unveils-4-sub-venues-for-2027-Spring-Festival-Gala-1TgOjHeDrY4/p.html" },
+    { id: "n14", date: "2026-12-29", src: "CGTN·China", title: "The other side of the mountain | Lights on the slope", link: "https://news.cgtn.com/news/2026-12-29/The-other-side-of-the-mountain-Lights-on-the-slope-1TgQurvOzAY/p.html" },
+    { id: "n15", date: "2026-12-29", src: "CGTN·China", title: "Wang Yi: China condemns US's arbitrary use of force against Cuba", link: "https://news.cgtn.com/news/2026-12-29/Wang-Yi-China-condemns-US-s-arbitrary-use-of-force-against-Cuba-1TgpkgjrQU8/p.html" }
   ],
   readings: [
     {
